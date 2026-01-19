@@ -1,0 +1,4 @@
+Contig	Operon	Operon_Pos	Prediction	CRISPRs	Distances	Prediction_Cas	Prediction_CRISPRs
+CP050869	CP050869@26	[920237, 942453]	Hybrid(I-A,III-B)	['CP050869_8', 'CP050869_9']	[0, 0]	Hybrid(I-A,III-B)	['I-A', 'I-A']
+CP050869	CP050869@8	[445795, 463434]	I-A	['CP050869_5', 'CP050869_6']	[57, 0]	I-A	['I-A', 'I-A']
+CP050869	CP050869@7	[402173, 432128]	Hybrid(I-A,III-D)	['CP050869_1', 'CP050869_2', 'CP050869_3', 'CP050869_4', 'CP050869_5']	[8447, 4347, 1459, 0, 9411]	Hybrid(I-A,III-D)	['I-A', 'I-A', 'I-A', 'I-A', 'I-A']

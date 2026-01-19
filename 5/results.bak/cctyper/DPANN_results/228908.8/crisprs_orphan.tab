@@ -1,0 +1,2 @@
+Contig	CRISPR	Start	End	Consensus_repeat	N_repeats	Repeat_len	Spacer_len_avg	Repeat_identity	Spacer_identity	Spacer_len_sem	Trusted	Prediction	Subtype	Subtype_probability
+AE017199	AE017199_2	488561	490537	CTTTCAATATTTCTAATATATTAGAAAC	29	28	41.6	92.9	44.2	1.0	True	I-B	I-B	0.919

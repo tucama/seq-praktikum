@@ -1,0 +1,2 @@
+Contig	CRISPR	Start	End	Consensus_repeat	N_repeats	Repeat_len	Spacer_len_avg	Repeat_identity	Spacer_identity	Spacer_len_sem	Trusted	Prediction	Subtype	Subtype_probability
+JAVZDR010000005	JAVZDR010000005_1	1378	1553	CCCTAACAGGCTGTCCATTATAACAAGGATTGAAAC	3	36	34	100.0	38.8	0.0	True	I-B	I-B	0.785

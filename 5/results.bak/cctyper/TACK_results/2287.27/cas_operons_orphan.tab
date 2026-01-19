@@ -1,0 +1,2 @@
+Contig	Operon	Start	End	Prediction	Complete_Interference	Complete_Adaptation	Best_type	Best_score	Genes	Positions	E-values	CoverageSeq	CoverageHMM	Strand_Interference	Strand_Adaptation
+CP050869	CP050869@6	331882	335018	III-B	67%	NA	III-B	14.0	['Cmr4_1_IIIB', 'Cmr5gr11_5_CAS-III-B', 'Cmr1gr7_0_CAS-III-B-III-C', 'Cmr6_1_IIIB']	[359, 360, 361, 362]	['3.40e-79', '5.10e-64', '4.30e-40', '7.70e-34']	[0.956, 0.975, 0.357, 0.98]	[1.0, 0.987, 0.988, 0.625]	1	NA
