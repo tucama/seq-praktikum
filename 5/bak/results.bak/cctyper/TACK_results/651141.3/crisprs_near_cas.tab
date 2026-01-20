@@ -1,0 +1,2 @@
+Contig	CRISPR	Start	End	Consensus_repeat	N_repeats	Repeat_len	Spacer_len_avg	Repeat_identity	Spacer_identity	Spacer_len_sem	Trusted	Prediction	Subtype	Subtype_probability
+CAKVVA010000047	CAKVVA010000047_1	4528	5677	GTTCTTGAGGACTAAGTTTATTTGTATTATTTGAAC	18	36	29.5	97.9	42.8	0.1	True	II-A	II-A	0.951

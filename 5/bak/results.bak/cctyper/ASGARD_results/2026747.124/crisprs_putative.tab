@@ -1,0 +1,2 @@
+Contig	CRISPR	Start	End	Consensus_repeat	N_repeats	Repeat_len	Spacer_len_avg	Repeat_identity	Spacer_identity	Spacer_len_sem	Trusted	Prediction	Subtype	Subtype_probability
+BPTO01000004	BPTO01000004_1	29874	30440	ATCATTGTTGTTATTACAAGTGTT	9	24	43.9	73.0	56.6	0.5	False	Unknown	I-B	0.724
