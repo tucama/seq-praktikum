@@ -1,2 +1,0 @@
-Contig	CRISPR	Start	End	Consensus_repeat	N_repeats	Repeat_len	Spacer_len_avg	Repeat_identity	Spacer_identity	Spacer_len_sem	Trusted	Prediction	Subtype	Subtype_probability
-JAKPCO010000001	JAKPCO010000001_1	491	2238	CTTTCAGTTCCCTTTTCCTCGGGATTCGCTTTGCGAC	24	37	37.4	94.4	43.8	0.3	True	Unknown	I-D	0.396

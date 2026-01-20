@@ -1,2 +1,0 @@
-Contig	CRISPR	Start	End	Consensus_repeat	N_repeats	Repeat_len	Spacer_len_avg	Repeat_identity	Spacer_identity	Spacer_len_sem	Trusted	Prediction	Subtype	Subtype_probability
-JAGSHN010000008	JAGSHN010000008_2	30352	30722	AACAACAGTCTGGTGAACAACACCATCTC	6	29	39.4	79.3	66.6	0.6	False	Unknown	I-B	0.406

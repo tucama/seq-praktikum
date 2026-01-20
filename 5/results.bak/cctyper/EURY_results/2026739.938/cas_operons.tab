@@ -1,2 +1,0 @@
-Contig	Operon	Start	End	Prediction	Complete_Interference	Complete_Adaptation	Best_type	Best_score	Genes	Positions	E-values	CoverageSeq	CoverageHMM	Strand_Interference	Strand_Adaptation
-JAYEGW010000042	JAYEGW010000042@1	921	8375	I-B	100%	0%	I-B	16.0	['Cas6_0_CAS-I-II-III-IV-V-VI', 'Cas8b_0_IB', 'Cas7_2_IB', 'Cas5_7_CAS-I-B', 'Cas3_1_CAS-I']	[1, 2, 3, 4, 5]	['9.30e-25', '1.80e-106', '7.10e-129', '3.00e-86', '1.00e-51']	[0.762, 0.615, 0.845, 0.932, 0.394]	[0.985, 1.0, 0.993, 0.992, 0.455]	1	NA

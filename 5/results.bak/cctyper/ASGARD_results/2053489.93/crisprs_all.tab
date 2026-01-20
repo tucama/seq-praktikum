@@ -1,2 +1,0 @@
-Contig	CRISPR	Start	End	Consensus_repeat	N_repeats	Repeat_len	Spacer_len_avg	Repeat_identity	Spacer_identity	Spacer_len_sem	Trusted	Prediction	Subtype	Subtype_probability
-JABCSI010000058	JABCSI010000058_1	1579	1931	CATCACCGAGATCACCGGCTTGG	6	23	43	87.9	56.0	0.0	False	Unknown	III-B	0.291

@@ -1,3 +1,0 @@
-Contig	CRISPR	Start	End	Consensus_repeat	N_repeats	Repeat_len	Spacer_len_avg	Repeat_identity	Spacer_identity	Spacer_len_sem	Trusted	Prediction	Subtype	Subtype_probability
-JAEFCZ010000084	JAEFCZ010000084_1	32	1900	GTTTCAATCCTTGTTATGATGGATTTATCATTTTGAT	26	37	36.3	100.0	42.2	0.2	True	I-B	I-B	0.939
-JAEFCZ010000084	JAEFCZ010000084-1_2	32	1899	gtttcaatccttgttatgatggatttatcattttga	26	36	37.3	100.0	44.9	0.2	True	Unknown	I-B	0.74
