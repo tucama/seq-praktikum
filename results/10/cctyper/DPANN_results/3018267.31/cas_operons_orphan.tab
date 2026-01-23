@@ -1,0 +1,2 @@
+Contig	Operon	Start	End	Prediction	Complete_Interference	Complete_Adaptation	Best_type	Best_score	Genes	Positions	E-values	CoverageSeq	CoverageHMM	Strand_Interference	Strand_Adaptation
+JAWAFC010000016	JAWAFC010000016@1	1	6028	III-C	67%	NA	III-C	11.0	['Cmr4gr7_1_CAS-III-B-III-C', 'Cas10_0_CAS-III-C', 'Cmr6_0_IIIC', 'Cmr1gr7_0_CAS-III-B-III-C', 'Cas6_8_CAS-I-II-III-IV-V-VI']	[1, 2, 3, 4, 5]	['3.10e-33', '3.60e-173', '1.60e-84', '8.50e-19', '1.60e-13']	[0.748, 0.982, 0.681, 0.502, 0.937]	[0.511, 0.998, 0.817, 0.977, 0.316]	-1	NA

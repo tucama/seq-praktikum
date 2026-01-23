@@ -1,0 +1,57 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink"
+     width="2094" height="600" viewBox="0 -600 2094 600">
+<defs>
+</defs>
+<path d="M210,-20 L210,-520" stroke="grey" stroke-width="1" fill="none" />
+<text x="160" y="-530" font-size="22" fill="grey" dy="0em">1000</text>
+<path d="M410,-20 L410,-520" stroke="grey" stroke-width="1" fill="none" />
+<text x="360" y="-530" font-size="22" fill="grey" dy="0em">2000</text>
+<path d="M610,-20 L610,-520" stroke="grey" stroke-width="1" fill="none" />
+<text x="560" y="-530" font-size="22" fill="grey" dy="0em">3000</text>
+<path d="M810,-20 L810,-520" stroke="grey" stroke-width="1" fill="none" />
+<text x="760" y="-530" font-size="22" fill="grey" dy="0em">4000</text>
+<path d="M1010,-20 L1010,-520" stroke="grey" stroke-width="1" fill="none" />
+<text x="960" y="-530" font-size="22" fill="grey" dy="0em">5000</text>
+<path d="M1210,-20 L1210,-520" stroke="grey" stroke-width="1" fill="none" />
+<text x="1160" y="-530" font-size="22" fill="grey" dy="0em">6000</text>
+<path d="M1410,-20 L1410,-520" stroke="grey" stroke-width="1" fill="none" />
+<text x="1360" y="-530" font-size="22" fill="grey" dy="0em">7000</text>
+<path d="M1610,-20 L1610,-520" stroke="grey" stroke-width="1" fill="none" />
+<text x="1560" y="-530" font-size="22" fill="grey" dy="0em">8000</text>
+<path d="M1810,-20 L1810,-520" stroke="grey" stroke-width="1" fill="none" />
+<text x="1760" y="-530" font-size="22" fill="grey" dy="0em">9000</text>
+<path d="M2010,-20 L2010,-520" stroke="grey" stroke-width="1" fill="none" />
+<text x="1960" y="-530" font-size="22" fill="grey" dy="0em">10000</text>
+<text x="16.0" y="-460" font-size="38" fill="black" dy="0em">I-B: JAWBON010000006@1 (90-10059)</text>
+<path d="M40.2,-400 L62.800000000000004,-400 L62.800000000000004,-350 L40.2,-350 L10.2,-375.0 L40.2,-400 Z" fill="#5b5ea6" fill-opacity="0.8" stroke="#5b5ea6" stroke-width="4" />
+<text x="10.2" y="-410" font-size="26" fill="black" dy="0em">Cas2</text>
+<path d="M99.6,-400 L267.40000000000003,-400 L267.40000000000003,-350 L99.6,-350 L69.6,-375.0 L99.6,-400 Z" fill="#5b5ea6" fill-opacity="0.8" stroke="#5b5ea6" stroke-width="4" />
+<text x="69.6" y="-320" font-size="26" fill="black" dy="0em">Cas1</text>
+<path d="M297.8,-400 L372.6,-400 L372.6,-350 L297.8,-350 L267.8,-375.0 L297.8,-400 Z" fill="#5b5ea6" fill-opacity="0.8" stroke="#5b5ea6" stroke-width="4" />
+<text x="267.8" y="-410" font-size="26" fill="black" dy="0em">Cas4</text>
+<path d="M404.6,-400 L862.8000000000001,-400 L862.8000000000001,-350 L404.6,-350 L374.6,-375.0 L404.6,-400 Z" fill="#efc050" fill-opacity="0.8" stroke="#efc050" stroke-width="4" />
+<text x="374.6" y="-320" font-size="26" fill="black" dy="0em">Cas3</text>
+<path d="M889.6,-400 L1009.4000000000001,-400 L1009.4000000000001,-350 L889.6,-350 L859.6,-375.0 L889.6,-400 Z" fill="#efc050" fill-opacity="0.8" stroke="#efc050" stroke-width="4" />
+<text x="859.6" y="-410" font-size="26" fill="black" dy="0em">Cas5</text>
+<path d="M1040.6,-400 L1206.0,-400 L1206.0,-350 L1040.6,-350 L1010.6,-375.0 L1040.6,-400 Z" fill="#efc050" fill-opacity="0.8" stroke="#efc050" stroke-width="4" />
+<text x="1010.6" y="-320" font-size="26" fill="black" dy="0em">Cas7</text>
+<path d="M1234.6000000000001,-400 L1572.8000000000002,-400 L1572.8000000000002,-350 L1234.6000000000001,-350 L1204.6000000000001,-375.0 L1234.6000000000001,-400 Z" fill="#efc050" fill-opacity="0.8" stroke="#efc050" stroke-width="4" />
+<text x="1204.6000000000001" y="-410" font-size="26" fill="black" dy="0em">Cas8b1</text>
+<path d="M1602.8000000000002,-400 L1719.0,-400 L1719.0,-350 L1602.8000000000002,-350 L1572.8000000000002,-375.0 L1602.8000000000002,-400 Z" fill="#dd1424" fill-opacity="0.8" stroke="#dd1424" stroke-width="4" />
+<text x="1572.8000000000002" y="-320" font-size="26" fill="black" dy="0em">Cas6</text>
+<path d="M1767.4,-400 L1835.0,-400 L1835.0,-350 L1767.4,-350 L1737.4,-375.0 L1767.4,-400 Z" fill="#d3c9c1" fill-opacity="0.8" stroke="#d3c9c1" stroke-width="4" />
+<text x="1737.4" y="-410" font-size="20" fill="black" dy="0em">9</text>
+<path d="M1895.6000000000001,-400 L2004.0,-400 L2004.0,-350 L1895.6000000000001,-350 L1865.6000000000001,-375.0 L1895.6000000000001,-400 Z" fill="#ff80e6" fill-opacity="0.8" stroke="#ff80e6" stroke-width="4" />
+<text x="1865.6000000000001" y="-320" font-size="26" fill="black" dy="0em">CasR</text>
+<path d="M10.2,-200 L65.6,-200 L65.6,-150 L10.2,-150 L10.2,-200 Z" fill="white" stroke="white" stroke-width="4" />
+<path d="M10.2,-200 L18.114285714285714,-200 L18.114285714285714,-150 L10.2,-150 L10.2,-200 Z" fill="black" />
+<path d="M18.114285714285714,-200 L26.02857142857143,-200 L26.02857142857143,-150 L18.114285714285714,-150 L18.114285714285714,-200 Z" fill="#f0f0f0" />
+<path d="M26.02857142857143,-200 L33.94285714285714,-200 L33.94285714285714,-150 L26.02857142857143,-150 L26.02857142857143,-200 Z" fill="black" />
+<path d="M33.94285714285714,-200 L41.857142857142854,-200 L41.857142857142854,-150 L33.94285714285714,-150 L33.94285714285714,-200 Z" fill="#f0f0f0" />
+<path d="M41.857142857142854,-200 L49.771428571428565,-200 L49.771428571428565,-150 L41.857142857142854,-150 L41.857142857142854,-200 Z" fill="black" />
+<path d="M49.771428571428565,-200 L57.685714285714276,-200 L57.685714285714276,-150 L49.771428571428565,-150 L49.771428571428565,-200 Z" fill="#f0f0f0" />
+<path d="M57.685714285714276,-200 L65.6,-200 L65.6,-150 L57.685714285714276,-150 L57.685714285714276,-200 Z" fill="black" />
+<text x="10.2" y="-210" font-size="26" fill="black" dy="0em">CRISPR: III-A</text>
+<text x="16.0" y="-260" font-size="38" fill="black" dy="0em">III-A: JAWBON010000011_1 (4942-5219)</text>
+</svg>

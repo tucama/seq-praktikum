@@ -1,0 +1,2 @@
+Contig	CRISPR	Start	End	Consensus_repeat	N_repeats	Repeat_len	Spacer_len_avg	Repeat_identity	Spacer_identity	Spacer_len_sem	Trusted	Prediction	Subtype	Subtype_probability
+SHMX01000013	SHMX01000013_3	14242	14952	CTTTCAATCTCCTTACTTGGAGCTTATTTTCTGCAGC	10	37	37.9	98.9	42.0	0.6	True	Unknown	I-B	0.295

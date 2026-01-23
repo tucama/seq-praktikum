@@ -1,0 +1,2 @@
+Contig	CRISPR	Start	End	Consensus_repeat	N_repeats	Repeat_len	Spacer_len_avg	Repeat_identity	Spacer_identity	Spacer_len_sem	Trusted	Prediction	Subtype	Subtype_probability
+JAWBON010000011	JAWBON010000011_1	4942	5219	GTTGCAAAAGCAAATCTAGAAAAACAAGGATTGAAAC	4	37	43.3	100.0	34.1	5.8	True	III-A	III-A	0.987

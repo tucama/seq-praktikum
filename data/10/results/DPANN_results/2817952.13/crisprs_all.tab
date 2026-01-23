@@ -1,0 +1,3 @@
+Contig	CRISPR	Start	End	Consensus_repeat	N_repeats	Repeat_len	Spacer_len_avg	Repeat_identity	Spacer_identity	Spacer_len_sem	Trusted	Prediction	Subtype	Subtype_probability
+JAVHOE010000151	JAVHOE010000151_1	3547	4428	GTTTCCATACTACATAGTGCGATTTAAAC	14	29	36.6	94.1	41.6	0.3	True	I-B	I-B	0.758
+JAVHOE010000151	JAVHOE010000151_2	4533	6663	GTTTCCATACTACATAGTGCGATTTAAAC	33	29	36.7	100.0	39.8	0.2	True	I-B	I-B	0.758

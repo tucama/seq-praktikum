@@ -1,0 +1,4 @@
+Contig	Operon	Operon_Pos	Prediction	CRISPRs	Distances	Prediction_Cas	Prediction_CRISPRs
+AP025226	AP025226@45	[1557747, 1577773]	III-B	['AP025226_6']	[0]	III-B	['Unknown']
+AP025226	AP025226@39	[1400757, 1416479]	I-A	['AP025226_3', 'AP025226_4']	[0, 352]	I-A	['I-A', 'I-A']
+AP025226	AP025226@40	[1428360, 1448412]	Hybrid(I-A,III-A)	['AP025226_4', 'AP025226_5']	[8157, 61]	Hybrid(I-A,III-A)	['I-A', 'Unknown']

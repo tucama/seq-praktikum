@@ -1,0 +1,2 @@
+Contig	CRISPR	Start	End	Consensus_repeat	N_repeats	Repeat_len	Spacer_len_avg	Repeat_identity	Spacer_identity	Spacer_len_sem	Trusted	Prediction	Subtype	Subtype_probability
+WJIT01000139	WJIT01000139_1	11651	11837	AGTTGCAAAAAGAAGTCTTAATATAAAGATTTGAAATG	3	38	36.5	100.0	55.3	0.5	False	Unknown	III-B	0.258

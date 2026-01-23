@@ -1,0 +1,3 @@
+Contig	CRISPR	Start	End	Consensus_repeat	N_repeats	Repeat_len	Spacer_len_avg	Repeat_identity	Spacer_identity	Spacer_len_sem	Trusted	Prediction	Subtype	Subtype_probability
+JAKPBT010000033	JAKPBT010000033_1	52	1605	CGGTTCATCCCCACGCATGTGGGGAACAC	26	29.0	32.0	98.7	39.9	0.0	True	I-E	I-E	1.0
+JAKPBT010000033	JAKPBT010000033-1_2	52	1604	cggttcatccccacgcatgtggggaacac	27	29.4	29.2	96.8	32.9	1.5	True	I-E	I-E	1.0

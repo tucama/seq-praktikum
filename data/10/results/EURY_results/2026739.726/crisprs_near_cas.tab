@@ -1,0 +1,2 @@
+Contig	CRISPR	Start	End	Consensus_repeat	N_repeats	Repeat_len	Spacer_len_avg	Repeat_identity	Spacer_identity	Spacer_len_sem	Trusted	Prediction	Subtype	Subtype_probability
+JAEWVS010000025	JAEWVS010000025_1	51	541	ATTTCAATCCACACACCCGCGAAGGGTGCGAC	8	32.0	33.6	100.0	42.1	0.6	True	I-C	I-C	1.0

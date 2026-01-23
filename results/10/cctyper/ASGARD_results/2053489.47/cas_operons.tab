@@ -1,0 +1,2 @@
+Contig	Operon	Start	End	Prediction	Complete_Interference	Complete_Adaptation	Best_type	Best_score	Genes	Positions	E-values	CoverageSeq	CoverageHMM	Strand_Interference	Strand_Adaptation
+WJIT01000005	WJIT01000005@1	297	6775	I-B	100%	0%	I-B	16.0	['Cas3_1_CAS-I', 'Cas5_7_CAS-I-B', 'Cas7_2_IB', 'Cas8b1_13_CAS-I-B', 'Cas6_5_CAS-I-II-III-IV-V-VI']	[2, 3, 4, 5, 6]	['1.50e-49', '2.00e-36', '1.60e-79', '7.10e-108', '5.70e-43']	[0.606, 0.987, 0.913, 0.971, 0.973]	[0.663, 0.983, 0.986, 0.998, 0.639]	-1	NA

@@ -1,0 +1,4 @@
+Contig	CRISPR	Start	End	Consensus_repeat	N_repeats	Repeat_len	Spacer_len_avg	Repeat_identity	Spacer_identity	Spacer_len_sem	Trusted	Prediction	Subtype	Subtype_probability
+JAVYUE010000007	JAVYUE010000007_1	25	1943	GTTAATCTACTATAGAATTGAAAG	31	24	39.2	100.0	42.7	0.3	True	I-A	I-A	0.993
+JAVYUE010000016	JAVYUE010000016_2	21	397	GTTTTAGTTTCTTTTCGTTATTA	7	23	36.0	100.0	44.1	0.6	True	I-D	I-D	0.987
+JAVYUE010000007	JAVYUE010000007-1_4	25	1943	gttaatctactatagaattgaaag	31	24	39.2	100.0	42.0	0.3	True	I-A	I-A	0.993

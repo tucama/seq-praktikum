@@ -1,0 +1,2 @@
+Contig	CRISPR	Start	End	Consensus_repeat	N_repeats	Repeat_len	Spacer_len_avg	Repeat_identity	Spacer_identity	Spacer_len_sem	Trusted	Prediction	Subtype	Subtype_probability
+DSJT01000006	DSJT01000006_1	11374	12240	GAATCAATAGAGAAAAATTGAAAG	14	24	40.8	100.0	43.9	0.5	True	I-A	I-A	0.864

@@ -1,0 +1,2 @@
+Contig	CRISPR	Start	End	Consensus_repeat	N_repeats	Repeat_len	Spacer_len_avg	Repeat_identity	Spacer_identity	Spacer_len_sem	Trusted	Prediction	Subtype	Subtype_probability
+NJBH01000052	NJBH01000052_1	13897	14027	CCAACTGGTGGTGGGCCTCCTAA	3	23	31	100.0	40.9	3.0	True	Unknown	III-A	0.521

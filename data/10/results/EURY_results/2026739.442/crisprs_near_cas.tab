@@ -1,0 +1,4 @@
+Contig	CRISPR	Start	End	Consensus_repeat	N_repeats	Repeat_len	Spacer_len_avg	Repeat_identity	Spacer_identity	Spacer_len_sem	Trusted	Prediction	Subtype	Subtype_probability
+JAENZM010000009	JAENZM010000009_1	8772	11058	GAGTTCCCCACATGCGTGGGGATGAACCG	38	29.0	32.0	100.0	42.5	0.0	True	I-E	I-E	1.0
+JAENZM010000009	JAENZM010000009_2	20108	21539	GTGTTCCCCATGCGTGTGGGGATGAACCG	24	29.0	32.0	100.0	43.6	0.0	True	I-E	I-E	1.0
+JAENZM010000009	JAENZM010000009-1_3	8772	11055	gagttccccacatgcgtggggatgaaccg	38	28.9	32.0	100.0	44.5	0.0	True	I-E	I-E	1.0

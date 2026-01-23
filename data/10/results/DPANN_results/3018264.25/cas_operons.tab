@@ -1,0 +1,2 @@
+Contig	Operon	Start	End	Prediction	Complete_Interference	Complete_Adaptation	Best_type	Best_score	Genes	Positions	E-values	CoverageSeq	CoverageHMM	Strand_Interference	Strand_Adaptation
+JAQTMQ010000010	JAQTMQ010000010@1	2444	11396	I-G	75%	50%	I-G	18.0	['Cas3_0_IU', 'Csx17_0_IU', 'Csb1gr7_0_CAS-I-U', 'Csb2_0_IU', 'Cas1_0_CAS-I-II-III-IV-V-VI']	[3, 4, 5, 6, 7]	['1.30e-74', '3.10e-198', '5.60e-51', '3.80e-52', '6.90e-108']	[0.69, 0.974, 0.537, 0.99, 0.567]	[0.675, 0.994, 0.988, 1.0, 0.994]	1	1

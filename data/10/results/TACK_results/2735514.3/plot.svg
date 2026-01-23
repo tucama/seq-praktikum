@@ -1,0 +1,60 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink"
+     width="2109" height="400" viewBox="0 -400 2109 400">
+<defs>
+</defs>
+<path d="M210,-20 L210,-320" stroke="grey" stroke-width="1" fill="none" />
+<text x="160" y="-330" font-size="22" fill="grey" dy="0em">1000</text>
+<path d="M410,-20 L410,-320" stroke="grey" stroke-width="1" fill="none" />
+<text x="360" y="-330" font-size="22" fill="grey" dy="0em">2000</text>
+<path d="M610,-20 L610,-320" stroke="grey" stroke-width="1" fill="none" />
+<text x="560" y="-330" font-size="22" fill="grey" dy="0em">3000</text>
+<path d="M810,-20 L810,-320" stroke="grey" stroke-width="1" fill="none" />
+<text x="760" y="-330" font-size="22" fill="grey" dy="0em">4000</text>
+<path d="M1010,-20 L1010,-320" stroke="grey" stroke-width="1" fill="none" />
+<text x="960" y="-330" font-size="22" fill="grey" dy="0em">5000</text>
+<path d="M1210,-20 L1210,-320" stroke="grey" stroke-width="1" fill="none" />
+<text x="1160" y="-330" font-size="22" fill="grey" dy="0em">6000</text>
+<path d="M1410,-20 L1410,-320" stroke="grey" stroke-width="1" fill="none" />
+<text x="1360" y="-330" font-size="22" fill="grey" dy="0em">7000</text>
+<path d="M1610,-20 L1610,-320" stroke="grey" stroke-width="1" fill="none" />
+<text x="1560" y="-330" font-size="22" fill="grey" dy="0em">8000</text>
+<path d="M1810,-20 L1810,-320" stroke="grey" stroke-width="1" fill="none" />
+<text x="1760" y="-330" font-size="22" fill="grey" dy="0em">9000</text>
+<path d="M2010,-20 L2010,-320" stroke="grey" stroke-width="1" fill="none" />
+<text x="1960" y="-330" font-size="22" fill="grey" dy="0em">10000</text>
+<text x="16.0" y="-260" font-size="38" fill="black" dy="0em">I-B: JABFQN010000008@1 (3295-13340)</text>
+<path d="M10.2,-200 L139.60000000000002,-200 L169.60000000000002,-175.0 L139.60000000000002,-150 L10.2,-150 L10.2,-200 Z" fill="#dd1424" fill-opacity="0.8" stroke="#dd1424" stroke-width="4" />
+<text x="10.2" y="-210" font-size="26" fill="black" dy="0em">Cas6</text>
+<path d="M199.0,-200 L365.6,-200 L365.6,-150 L199.0,-150 L169.0,-175.0 L199.0,-200 Z" fill="#efc050" fill-opacity="0.8" stroke="#efc050" stroke-width="4" />
+<text x="169.0" y="-120" font-size="26" fill="black" dy="0em">Cas8b7</text>
+<path d="M393.6,-200 L781.6,-200 L781.6,-150 L393.6,-150 L363.6,-175.0 L393.6,-200 Z" fill="#efc050" fill-opacity="0.8" stroke="#efc050" stroke-width="4" />
+<text x="363.6" y="-210" font-size="26" fill="black" dy="0em">Cas3</text>
+<path d="M809.0,-200 L912.0,-200 L912.0,-150 L809.0,-150 L779.0,-175.0 L809.0,-200 Z" fill="#efc050" fill-opacity="0.8" stroke="#efc050" stroke-width="4" />
+<text x="779.0" y="-120" font-size="26" fill="black" dy="0em">Cas5</text>
+<path d="M945.0,-200 L1100.2,-200 L1100.2,-150 L945.0,-150 L915.0,-175.0 L945.0,-200 Z" fill="#efc050" fill-opacity="0.8" stroke="#efc050" stroke-width="4" />
+<text x="915.0" y="-210" font-size="26" fill="black" dy="0em">Cas7</text>
+<path d="M1130.6000000000001,-200 L1165.2,-200 L1165.2,-150 L1130.6000000000001,-150 L1100.6000000000001,-175.0 L1130.6000000000001,-200 Z" fill="#d3c9c1" fill-opacity="0.8" stroke="#d3c9c1" stroke-width="4" />
+<text x="1100.6000000000001" y="-120" font-size="20" fill="black" dy="0em">9</text>
+<path d="M1213.8,-200 L1312.6000000000001,-200 L1312.6000000000001,-150 L1213.8,-150 L1183.8,-175.0 L1213.8,-200 Z" fill="#5b5ea6" fill-opacity="0.8" stroke="#5b5ea6" stroke-width="4" />
+<text x="1183.8" y="-210" font-size="26" fill="black" dy="0em">Cas4</text>
+<path d="M1342.0,-200 L1417.4,-200 L1417.4,-150 L1342.0,-150 L1312.0,-175.0 L1342.0,-200 Z" fill="#d3c9c1" fill-opacity="0.8" stroke="#d3c9c1" stroke-width="4" />
+<text x="1312.0" y="-120" font-size="20" fill="black" dy="0em">11</text>
+<path d="M1448.0,-200 L1482.6000000000001,-200 L1482.6000000000001,-150 L1448.0,-150 L1418.0,-175.0 L1448.0,-200 Z" fill="#d3c9c1" fill-opacity="0.8" stroke="#d3c9c1" stroke-width="4" />
+<text x="1418.0" y="-210" font-size="20" fill="black" dy="0em">12</text>
+<path d="M1521.6000000000001,-200 L1539.4,-200 L1539.4,-150 L1521.6000000000001,-150 L1491.6000000000001,-175.0 L1521.6000000000001,-200 Z" fill="#5b5ea6" fill-opacity="0.8" stroke="#5b5ea6" stroke-width="4" />
+<text x="1491.6000000000001" y="-120" font-size="26" fill="black" dy="0em">Cas2</text>
+<path d="M1581.0,-200 L1757.8000000000002,-200 L1757.8000000000002,-150 L1581.0,-150 L1551.0,-175.0 L1581.0,-200 Z" fill="#5b5ea6" fill-opacity="0.8" stroke="#5b5ea6" stroke-width="4" />
+<text x="1551.0" y="-210" font-size="26" fill="black" dy="0em">Cas1</text>
+<path d="M1791.4,-200 L1940.6000000000001,-200 L1940.6000000000001,-150 L1791.4,-150 L1761.4,-175.0 L1791.4,-200 Z" fill="#5b5ea6" fill-opacity="0.8" stroke="#5b5ea6" stroke-width="4" />
+<text x="1761.4" y="-120" font-size="26" fill="black" dy="0em">Cas4</text>
+<path d="M1966.2,-200 L2019.2,-200 L2019.2,-150 L1966.2,-150 L1966.2,-200 Z" fill="white" stroke="white" stroke-width="4" />
+<path d="M1966.2,-200 L1973.7714285714287,-200 L1973.7714285714287,-150 L1966.2,-150 L1966.2,-200 Z" fill="black" />
+<path d="M1973.7714285714287,-200 L1981.3428571428574,-200 L1981.3428571428574,-150 L1973.7714285714287,-150 L1973.7714285714287,-200 Z" fill="#f0f0f0" />
+<path d="M1981.3428571428574,-200 L1988.914285714286,-200 L1988.914285714286,-150 L1981.3428571428574,-150 L1981.3428571428574,-200 Z" fill="black" />
+<path d="M1988.914285714286,-200 L1996.4857142857147,-200 L1996.4857142857147,-150 L1988.914285714286,-150 L1988.914285714286,-200 Z" fill="#f0f0f0" />
+<path d="M1996.4857142857147,-200 L2004.0571428571434,-200 L2004.0571428571434,-150 L1996.4857142857147,-150 L1996.4857142857147,-200 Z" fill="black" />
+<path d="M2004.0571428571434,-200 L2011.628571428572,-200 L2011.628571428572,-150 L2004.0571428571434,-150 L2004.0571428571434,-200 Z" fill="#f0f0f0" />
+<path d="M2011.628571428572,-200 L2019.2000000000007,-200 L2019.2000000000007,-150 L2011.628571428572,-150 L2011.628571428572,-200 Z" fill="black" />
+<text x="1966.2" y="-210" font-size="26" fill="black" dy="0em">CRISPR</text>
+</svg>

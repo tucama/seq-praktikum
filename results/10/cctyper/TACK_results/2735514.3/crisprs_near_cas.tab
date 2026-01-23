@@ -1,0 +1,2 @@
+Contig	CRISPR	Start	End	Consensus_repeat	N_repeats	Repeat_len	Spacer_len_avg	Repeat_identity	Spacer_identity	Spacer_len_sem	Trusted	Prediction	Subtype	Subtype_probability
+JABFQN010000008	JABFQN010000008_1	13075	13340	GATGCAGAGCAAAAATCCCAATAAAGGGAATTGAAAG	4	37	39.3	100.0	44.0	0.9	True	Unknown	III-A	0.379
