@@ -1,3 +1,0 @@
-Contig	Operon	Operon_Pos	Prediction	CRISPRs	Distances	Prediction_Cas	Prediction_CRISPRs
-CP031156	CP031156@3	[142344, 156589]	III-D	['CP031156_1', 'CP031156_2', 'CP031156_3']	[221, 0, 8617]	III-D	['Unknown', 'III-D', 'I-A']
-CP031156	CP031156@4	[161503, 198848]	I-A	['CP031156_3', 'CP031156_4', 'CP031156_5']	[0, 0, 0]	I-A	['I-A', 'I-A', 'I-A']

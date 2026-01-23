@@ -1,3 +1,0 @@
-Contig	CRISPR	Start	End	Consensus_repeat	N_repeats	Repeat_len	Spacer_len_avg	Repeat_identity	Spacer_identity	Spacer_len_sem	Trusted	Prediction	Subtype	Subtype_probability
-JAKOTO010000025	JAKOTO010000025_1	36869	37788	TCTTTCAGTGCTGTTATGAGAGGTTCAACTGC	11	32	56.8	96.0	68.4	1.4	False	Unknown	III-B	0.336
-JAKOTO010000069	JAKOTO010000069_2	16126	16425	ATTTCAATTCCTCCAAGGTACGGTACAAAC	5	30	37.5	94.9	43.1	0.6	True	I-B	I-B	0.971

@@ -1,3 +1,0 @@
-Contig	CRISPR	Start	End	Consensus_repeat	N_repeats	Repeat_len	Spacer_len_avg	Repeat_identity	Spacer_identity	Spacer_len_sem	Trusted	Prediction	Subtype	Subtype_probability
-JAWBBN010000020	JAWBBN010000020_2	12237	13948	GAAACAATAGAGAAAAATTGAAAG	27	24	40.9	100.0	42.1	0.4	True	I-A	I-A	0.885
-JAWBBN010000039	JAWBBN010000039_6	1686	3638	CTTTCTATTATCTCTTGATTGCGTC	29	25	43.9	100.0	42.6	0.8	True	Unknown	I-A	0.697

@@ -1,2 +1,0 @@
-Contig	Operon	Start	End	Prediction	Complete_Interference	Complete_Adaptation	Best_type	Best_score	Genes	Positions	E-values	CoverageSeq	CoverageHMM	Strand_Interference	Strand_Adaptation
-WANZ01000015	WANZ01000015@1	72	2312	I-B	40%	0%	I-B	12.0	['Cas5_2_CAS-I-B', 'Cas7_1_IB', 'Cas11b_2_CAS-I-B']	[2, 3, 4]	['6.30e-34', '1.40e-59', '1.10e-06']	[0.729, 0.825, 0.742]	[0.938, 0.832, 0.72]	-1	NA

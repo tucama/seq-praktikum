@@ -1,3 +1,0 @@
-Contig	CRISPR	Start	End	Consensus_repeat	N_repeats	Repeat_len	Spacer_len_avg	Repeat_identity	Spacer_identity	Spacer_len_sem	Trusted	Prediction	Subtype	Subtype_probability
-AHJR01000001	AHJR01000001_1	849694	855812	CTTTCAATTCTATAGTAGATTATC	97	24	39.5	97.2	43.0	0.2	True	I-A	I-A	0.994
-AHJR01000001	AHJR01000001_2	860409	865757	GATAATCTACTATAGAATTGAAAG	85	24	39.4	100.0	43.3	0.2	True	I-A	I-A	0.994

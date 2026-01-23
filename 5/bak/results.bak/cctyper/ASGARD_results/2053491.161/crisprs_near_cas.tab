@@ -1,3 +1,0 @@
-Contig	CRISPR	Start	End	Consensus_repeat	N_repeats	Repeat_len	Spacer_len_avg	Repeat_identity	Spacer_identity	Spacer_len_sem	Trusted	Prediction	Subtype	Subtype_probability
-JAWAQK010000048	JAWAQK010000048_5	36	536	GTTTCAACACGACGATCGTTCTTCTGAAAC	8	30	37.3	100.0	43.0	0.5	True	I-B	I-B	0.98
-JAWAQK010000072	JAWAQK010000072_10	8304	8817	GTTTGAATCAGACTAGAAGTAGGGTTGAAAC	8	31	38.0	100.0	44.2	0.6	True	I-B	I-B	0.77

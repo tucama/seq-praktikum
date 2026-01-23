@@ -1,2 +1,0 @@
-Contig	CRISPR	Start	End	Consensus_repeat	N_repeats	Repeat_len	Spacer_len_avg	Repeat_identity	Spacer_identity	Spacer_len_sem	Trusted	Prediction	Subtype	Subtype_probability
-JALWJO010000021	JALWJO010000021_3	24061	24424	CTTCCACACTATCTAGTTCTTCTTAAAC	6	28	39.2	100.0	40.6	1.4	True	I-B	I-B	0.945

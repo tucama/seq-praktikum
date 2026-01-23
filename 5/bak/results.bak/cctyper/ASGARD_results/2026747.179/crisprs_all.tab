@@ -1,2 +1,0 @@
-Contig	CRISPR	Start	End	Consensus_repeat	N_repeats	Repeat_len	Spacer_len_avg	Repeat_identity	Spacer_identity	Spacer_len_sem	Trusted	Prediction	Subtype	Subtype_probability
-DAOVER010000002	DAOVER010000002_1	2898	3240	GTTGCAATTGATGAATCAGGGAGAGAGTAAATGCAACA	5	38	38.2	97.9	44.9	0.6	True	Unknown	III-B	0.247

@@ -1,4 +1,0 @@
-Contig	Operon	Start	End	Prediction	Complete_Interference	Complete_Adaptation	Best_type	Best_score	Genes	Positions	E-values	CoverageSeq	CoverageHMM	Strand_Interference	Strand_Adaptation
-JAACQH010000085	JAACQH010000085@1	277	5508	I-B	80%	0%	I-B	11.0	['Cas3_0_I', 'Cas5_0_CAS-I', 'Cas7_0_CAS-I-B', 'Cas8b2_6_CAS-I-B']	[1, 2, 3, 4]	['2.20e-80', '4.80e-21', '5.40e-53', '1.20e-102']	[0.454, 0.563, 0.902, 0.993]	[0.98, 0.687, 0.931, 0.971]	-1	NA
-JAACQH010000066	JAACQH010000066@1	305	6399	I-B	80%	0%	I-B	14.0	['Cas8b1_13_CAS-I-B', 'Cas7_2_IB', 'Cas5_7_CAS-I-B', 'Cas3_1_CAS-I']	[1, 2, 3, 4]	['4.40e-143', '3.30e-94', '3.80e-43', '1.20e-53']	[0.972, 0.92, 0.688, 0.712]	[0.998, 0.993, 0.72, 0.784]	1	NA
-JAACQH010000087	JAACQH010000087@1	3	4373	I-B	60%	0%	I-B	8.0	['Cas3_1_CAS-I', 'Cas5_10_CAS-I-B', 'Cas7b_0_CAS-I-B-I-C']	[1, 2, 3]	['8.60e-48', '1.10e-40', '1.30e-63']	[0.776, 0.872, 0.784]	[0.812, 0.929, 0.996]	-1	NA
