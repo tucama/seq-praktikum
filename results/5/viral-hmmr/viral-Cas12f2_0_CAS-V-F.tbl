@@ -1,0 +1,15 @@
+#                                                                --- full sequence ---- --- best 1 domain ---- --- domain number estimation ----
+# target name         accession  query name           accession    E-value  score  bias   E-value  score  bias   exp reg clu  ov env dom rep inc description of target
+# ------------------- ---------- -------------------- ---------- --------- ------ ----- --------- ------ -----   --- --- --- --- --- --- --- --- ---------------------
+Ga0080003_1001008_772 -          Cas14c               -            2.5e-06   27.5   0.5   6.9e-06   26.0   0.2   1.7   1   1   0   2   2   2   1 [5765 - 5136] (REVERSE SENSE) 
+Ga0080006_1163470_109 -          Cas14c               -            4.5e-06   26.6   0.1   4.5e-06   26.6   0.1   1.7   2   0   0   2   2   2   1 [2742 - 4142] 
+#
+# Program:         hmmsearch
+# Version:         3.4 (Aug 2023)
+# Pipeline mode:   SEARCH
+# Query file:      ./data/hmm_profiles/Cas12f2_0_CAS-V-F.hmm
+# Target file:     ./results/5/viralaminoacids.fa
+# Option settings: hmmsearch --tblout ./results/5/hmmr/viral-Cas12f2_0_CAS-V-F.tbl -E 1e-05 ./data/hmm_profiles/Cas12f2_0_CAS-V-F.hmm ./results/5/viralaminoacids.fa 
+# Current dir:     /home/tucamar/Documents/unileipzig/01-seq/praktikum
+# Date:            Thu Jan 29 14:59:05 2026
+# [ok]

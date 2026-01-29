@@ -1,0 +1,15 @@
+#                                                               --- full sequence ---- --- best 1 domain ---- --- domain number estimation ----
+# target name        accession  query name           accession    E-value  score  bias   E-value  score  bias   exp reg clu  ov env dom rep inc description of target
+#------------------- ---------- -------------------- ---------- --------- ------ ----- --------- ------ -----   --- --- --- --- --- --- --- --- ---------------------
+Draft_10000759_454   -          icity0040            -            5.2e-40  138.3   0.0   6.7e-40  137.9   0.0   1.1   1   0   0   1   1   1   1 [29245 - 30423] 
+TOLCLC_10001332_1232 -          icity0040            -            5.2e-40  138.3   0.0   6.7e-40  137.9   0.0   1.1   1   0   0   1   1   1   1 [27377 - 26199] (REVERSE SENSE) 
+#
+# Program:         hmmsearch
+# Version:         3.4 (Aug 2023)
+# Pipeline mode:   SEARCH
+# Query file:      ./data/hmm_profiles/RT_0_CAS-III-AM-III-B.hmm
+# Target file:     ./results/5/viralaminoacids.fa
+# Option settings: hmmsearch --tblout ./results/5/hmmr/viral-RT_0_CAS-III-AM-III-B.tbl -E 1e-05 ./data/hmm_profiles/RT_0_CAS-III-AM-III-B.hmm ./results/5/viralaminoacids.fa 
+# Current dir:     /home/tucamar/Documents/unileipzig/01-seq/praktikum
+# Date:            Thu Jan 29 14:59:25 2026
+# [ok]

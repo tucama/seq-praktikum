@@ -1,0 +1,14 @@
+#                                                               --- full sequence ---- --- best 1 domain ---- --- domain number estimation ----
+# target name        accession  query name           accession    E-value  score  bias   E-value  score  bias   exp reg clu  ov env dom rep inc description of target
+#------------------- ---------- -------------------- ---------- --------- ------ ----- --------- ------ -----   --- --- --- --- --- --- --- --- ---------------------
+JABCTZ010000040_13_4 -          icity0106            -            5.1e-17   56.7  24.6   1.4e-10   35.5  11.5   3.3   1   1   1   2   2   2   2 JABCTZ010000040_13.1 [Candidatus Heimdallarchaeota archaeon strain HM7_B34 _ 2026747.25]
+#
+# Program:         hmmsearch
+# Version:         3.4 (Aug 2023)
+# Pipeline mode:   SEARCH
+# Query file:      ./data/hmm_profiles/TPR_0_CAS-III-B.hmm
+# Target file:     ./results/5/archealcasaa.fasta
+# Option settings: hmmsearch --tblout ./results/5/archeal-hmmr/archeal-TPR_0_CAS-III-B.tbl -E 1e-05 ./data/hmm_profiles/TPR_0_CAS-III-B.hmm ./results/5/archealcasaa.fasta 
+# Current dir:     /home/tucamar/Documents/unileipzig/01-seq/praktikum
+# Date:            Thu Jan 29 20:02:20 2026
+# [ok]

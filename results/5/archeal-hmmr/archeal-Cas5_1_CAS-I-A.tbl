@@ -1,0 +1,26 @@
+#                                                               --- full sequence ---- --- best 1 domain ---- --- domain number estimation ----
+# target name        accession  query name           accession    E-value  score  bias   E-value  score  bias   exp reg clu  ov env dom rep inc description of target
+#------------------- ---------- -------------------- ---------- --------- ------ ----- --------- ------ -----   --- --- --- --- --- --- --- --- ---------------------
+CP050869_473_4       -          cd09753              -            7.5e-72  236.0   0.0   9.9e-72  235.6   0.0   1.2   1   0   0   1   1   1   1 CP050869_473.1 [Saccharolobus solfataricus strain POZ149 | 2287.27]
+AHJS01000001_960_1   -          cd09753              -            1.4e-70  231.8   0.0   1.9e-70  231.4   0.0   1.2   1   0   0   1   1   1   1 Sulfolobus islandicus M.16.46 contig001, whole genome shotgun sequence.   [Sulfolobus islandicus M.16.46 | 1132505.7]
+CP050869_440_1       -          cd09753              -            3.1e-70  230.7   0.3   4.1e-70  230.3   0.3   1.1   1   0   0   1   1   1   1 CP050869_440.1 [Saccharolobus solfataricus strain POZ149 | 2287.27]
+AHJR01000001_904_1   -          cd09753              -            1.2e-69  228.8   1.5   1.5e-69  228.5   1.5   1.1   1   0   0   1   1   1   1 Sulfolobus islandicus M.16.43 chromosome, whole genome shotgun sequence.   [Sulfolobus islandicus M.16.43 | 1132504.5]
+AHJS01000002_36_1    -          cd09753              -            1.2e-69  228.8   1.5   1.5e-69  228.5   1.5   1.1   1   0   0   1   1   1   1 Sulfolobus islandicus M.16.46 contig002, whole genome shotgun sequence.   [Sulfolobus islandicus M.16.46 | 1132505.7]
+CP050869_1015_1      -          cd09753              -            7.2e-68  223.0   0.5   8.8e-68  222.7   0.5   1.1   1   0   0   1   1   1   1 CP050869_1015.1 [Saccharolobus solfataricus strain POZ149 | 2287.27]
+CP031156_169_1       -          cd09753              -            8.4e-67  219.5   0.2   1.1e-66  219.2   0.2   1.1   1   0   0   1   1   1   1 CP031156_169.1 [Metallosphaera prunae strain Ron 12/II | 47304.5]
+MDVT01000001_8_4     -          cd09753              -            6.2e-35  115.5   0.0   8.8e-35  115.0   0.0   1.2   1   0   0   1   1   1   1 Archaeon Odin LCB_4 OdinLCB4_contig000001, whole genome shotgun sequence.   [archaeon Odin LCB_4 _ 1841599.4]
+AHJR01000001_891_4   -          cd09753              -            7.9e-34  111.9   0.1     1e-33  111.6   0.1   1.1   1   0   0   1   1   1   1 Sulfolobus islandicus M.16.43 chromosome, whole genome shotgun sequence.   [Sulfolobus islandicus M.16.43 | 1132504.5]
+JALWRR010000177_1_4  -          cd09753              -            3.6e-31  103.3   0.0   7.1e-31  102.3   0.0   1.4   1   1   0   1   1   1   1 MAG: Asgard group archaeon isolate M2_metabat1_scaf2bin.245 M2_NODE_67086_length_3161_cov_2.379367, whole genome shotgun sequence.   [Asgard group archaeon M2_metabat1_scaf2bin.245 _ 2591838.16]
+JAWBBN010000027_4_4  -          cd09753              -              2e-25   84.5   0.0   2.1e-23   77.9   0.0   2.3   1   1   0   1   1   1   1 MAG: Thermosphaera sp. isolate GMQP_201705_bins_22 GMQP_201705_bins_22_scaffold_27, whole genome shotgun sequence.   [Thermosphaera sp. GMQP_201705_bins_22 | 2831947.9]
+JAWBBN010000021_5_1  -          cd09753              -            7.4e-17   56.6   0.0   3.2e-15   51.2   0.0   2.2   1   1   0   1   1   1   1 MAG: Thermosphaera sp. isolate GMQP_201705_bins_22 GMQP_201705_bins_22_scaffold_21, whole genome shotgun sequence.   [Thermosphaera sp. GMQP_201705_bins_22 | 2831947.9]
+JAWBBN010000005_85_4 -          cd09753              -            2.6e-14   48.2   0.5   4.2e-13   44.3   0.5   2.2   1   1   0   1   1   1   1 MAG: Thermosphaera sp. isolate GMQP_201705_bins_22 GMQP_201705_bins_22_scaffold_5, whole genome shotgun sequence.   [Thermosphaera sp. GMQP_201705_bins_22 | 2831947.9]
+#
+# Program:         hmmsearch
+# Version:         3.4 (Aug 2023)
+# Pipeline mode:   SEARCH
+# Query file:      ./data/hmm_profiles/Cas5_1_CAS-I-A.hmm
+# Target file:     ./results/5/archealcasaa.fasta
+# Option settings: hmmsearch --tblout ./results/5/archeal-hmmr/archeal-Cas5_1_CAS-I-A.tbl -E 1e-05 ./data/hmm_profiles/Cas5_1_CAS-I-A.hmm ./results/5/archealcasaa.fasta 
+# Current dir:     /home/tucamar/Documents/unileipzig/01-seq/praktikum
+# Date:            Thu Jan 29 20:02:01 2026
+# [ok]

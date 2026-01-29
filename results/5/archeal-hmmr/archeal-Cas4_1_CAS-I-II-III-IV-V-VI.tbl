@@ -1,0 +1,23 @@
+#                                                               --- full sequence ---- --- best 1 domain ---- --- domain number estimation ----
+# target name        accession  query name           accession    E-value  score  bias   E-value  score  bias   exp reg clu  ov env dom rep inc description of target
+#------------------- ---------- -------------------- ---------- --------- ------ ----- --------- ------ -----   --- --- --- --- --- --- --- --- ---------------------
+CP050869_429_1       -          cd09659              -           1.6e-114  377.0   0.0  1.8e-114  376.8   0.0   1.0   1   0   0   1   1   1   1 CP050869_429.1 [Saccharolobus solfataricus strain POZ149 | 2287.27]
+AHJR01000001_896_1   -          cd09659              -             2e-113  373.4   0.0  2.3e-113  373.2   0.0   1.0   1   0   0   1   1   1   1 Sulfolobus islandicus M.16.43 chromosome, whole genome shotgun sequence.   [Sulfolobus islandicus M.16.43 | 1132504.5]
+AHJS01000002_28_1    -          cd09659              -             2e-113  373.4   0.0  2.3e-113  373.2   0.0   1.0   1   0   0   1   1   1   1 Sulfolobus islandicus M.16.46 contig002, whole genome shotgun sequence.   [Sulfolobus islandicus M.16.46 | 1132505.7]
+AHJS01000001_972_4   -          cd09659              -            6.1e-85  280.0   0.0   6.8e-85  279.8   0.0   1.0   1   0   0   1   1   1   1 Sulfolobus islandicus M.16.46 contig001, whole genome shotgun sequence.   [Sulfolobus islandicus M.16.46 | 1132505.7]
+CP050869_481_4       -          cd09659              -            1.5e-84  278.7   0.0   1.7e-84  278.6   0.0   1.0   1   0   0   1   1   1   1 CP050869_481.1 [Saccharolobus solfataricus strain POZ149 | 2287.27]
+CP031156_165_4       -          cd09659              -            8.9e-83  272.9   0.0     1e-82  272.7   0.0   1.0   1   0   0   1   1   1   1 CP031156_165.1 [Metallosphaera prunae strain Ron 12/II | 47304.5]
+JAWBBN010000005_93_4 -          cd09659              -            1.4e-75  249.3   0.0   1.6e-75  249.1   0.0   1.0   1   0   0   1   1   1   1 MAG: Thermosphaera sp. isolate GMQP_201705_bins_22 GMQP_201705_bins_22_scaffold_5, whole genome shotgun sequence.   [Thermosphaera sp. GMQP_201705_bins_22 | 2831947.9]
+MDVT01000001_4_4     -          cd09659              -              1e-73  243.2   0.0   1.5e-73  242.7   0.0   1.2   1   0   0   1   1   1   1 Archaeon Odin LCB_4 OdinLCB4_contig000001, whole genome shotgun sequence.   [archaeon Odin LCB_4 _ 1841599.4]
+JAWAQK010000041_14_4 -          cd09659              -            8.9e-67  220.4   0.1   1.7e-66  219.5   0.1   1.4   1   1   0   1   1   1   1 MAG: Candidatus Thorarchaeota archaeon isolate SZTDM-2_201709_bins_98 SZTDM-2_201709_bins_98_scaffold_41, whole genome shotgun sequence.   [Candidatus Thorarchaeota archaeon SZTDM-2_201709_bins_98 _ 2053491.161]
+JASGVY010000048_9_1  -          cd09659              -            2.7e-59  195.9   0.0     9e-59  194.2   0.0   1.7   1   1   0   1   1   1   1 MAG: Euryarchaeota archaeon isolate MAG97_MWBP c_000000030913, whole genome shotgun sequence.   [Euryarchaeota archaeon MAG97_MWBP | 2026739.881]
+#
+# Program:         hmmsearch
+# Version:         3.4 (Aug 2023)
+# Pipeline mode:   SEARCH
+# Query file:      ./data/hmm_profiles/Cas4_1_CAS-I-II-III-IV-V-VI.hmm
+# Target file:     ./results/5/archealcasaa.fasta
+# Option settings: hmmsearch --tblout ./results/5/archeal-hmmr/archeal-Cas4_1_CAS-I-II-III-IV-V-VI.tbl -E 1e-05 ./data/hmm_profiles/Cas4_1_CAS-I-II-III-IV-V-VI.hmm ./results/5/archealcasaa.fasta 
+# Current dir:     /home/tucamar/Documents/unileipzig/01-seq/praktikum
+# Date:            Thu Jan 29 20:02:00 2026
+# [ok]

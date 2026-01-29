@@ -1,0 +1,14 @@
+#                                                               --- full sequence ---- --- best 1 domain ---- --- domain number estimation ----
+# target name        accession  query name           accession    E-value  score  bias   E-value  score  bias   exp reg clu  ov env dom rep inc description of target
+#------------------- ---------- -------------------- ---------- --------- ------ ----- --------- ------ -----   --- --- --- --- --- --- --- --- ---------------------
+MDVT01000006_132_4   -          cls000955            -            1.1e-42  141.5   0.0   1.3e-42  141.2   0.0   1.0   1   0   0   1   1   1   1 Archaeon Odin LCB_4 OdinLCB4_contig000006, whole genome shotgun sequence.   [archaeon Odin LCB_4 _ 1841599.4]
+#
+# Program:         hmmsearch
+# Version:         3.4 (Aug 2023)
+# Pipeline mode:   SEARCH
+# Query file:      ./data/hmm_profiles/Csx1_10_CAS-III.hmm
+# Target file:     ./results/5/archealcasaa.fasta
+# Option settings: hmmsearch --tblout ./results/5/archeal-hmmr/archeal-Csx1_10_CAS-III.tbl -E 1e-05 ./data/hmm_profiles/Csx1_10_CAS-III.hmm ./results/5/archealcasaa.fasta 
+# Current dir:     /home/tucamar/Documents/unileipzig/01-seq/praktikum
+# Date:            Thu Jan 29 20:02:18 2026
+# [ok]

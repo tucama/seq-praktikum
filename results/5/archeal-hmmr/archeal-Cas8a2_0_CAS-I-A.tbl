@@ -1,0 +1,14 @@
+#                                                               --- full sequence ---- --- best 1 domain ---- --- domain number estimation ----
+# target name        accession  query name           accession    E-value  score  bias   E-value  score  bias   exp reg clu  ov env dom rep inc description of target
+#------------------- ---------- -------------------- ---------- --------- ------ ----- --------- ------ -----   --- --- --- --- --- --- --- --- ---------------------
+AHJR01000001_888_4   -          C19_Csa8a2           -            3.5e-07   24.6   1.4   7.3e-07   23.5   1.3   1.7   1   1   0   1   1   1   1 Sulfolobus islandicus M.16.43 chromosome, whole genome shotgun sequence.   [Sulfolobus islandicus M.16.43 | 1132504.5]
+#
+# Program:         hmmsearch
+# Version:         3.4 (Aug 2023)
+# Pipeline mode:   SEARCH
+# Query file:      ./data/hmm_profiles/Cas8a2_0_CAS-I-A.hmm
+# Target file:     ./results/5/archealcasaa.fasta
+# Option settings: hmmsearch --tblout ./results/5/archeal-hmmr/archeal-Cas8a2_0_CAS-I-A.tbl -E 1e-05 ./data/hmm_profiles/Cas8a2_0_CAS-I-A.hmm ./results/5/archealcasaa.fasta 
+# Current dir:     /home/tucamar/Documents/unileipzig/01-seq/praktikum
+# Date:            Thu Jan 29 20:02:05 2026
+# [ok]

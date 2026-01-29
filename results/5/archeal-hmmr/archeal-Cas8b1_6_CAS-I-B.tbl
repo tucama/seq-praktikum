@@ -1,0 +1,14 @@
+#                                                               --- full sequence ---- --- best 1 domain ---- --- domain number estimation ----
+# target name        accession  query name           accession    E-value  score  bias   E-value  score  bias   exp reg clu  ov env dom rep inc description of target
+#------------------- ---------- -------------------- ---------- --------- ------ ----- --------- ------ -----   --- --- --- --- --- --- --- --- ---------------------
+JAEFCZ010000084_9_4  -          icity0008            -           1.2e-111  369.1  24.3  1.4e-111  368.9  24.3   1.0   1   0   0   1   1   1   1 JAEFCZ010000084_9.1 [Nitrosopumilus sp. strain PfA | 2024843.53]
+#
+# Program:         hmmsearch
+# Version:         3.4 (Aug 2023)
+# Pipeline mode:   SEARCH
+# Query file:      ./data/hmm_profiles/Cas8b1_6_CAS-I-B.hmm
+# Target file:     ./results/5/archealcasaa.fasta
+# Option settings: hmmsearch --tblout ./results/5/archeal-hmmr/archeal-Cas8b1_6_CAS-I-B.tbl -E 1e-05 ./data/hmm_profiles/Cas8b1_6_CAS-I-B.hmm ./results/5/archealcasaa.fasta 
+# Current dir:     /home/tucamar/Documents/unileipzig/01-seq/praktikum
+# Date:            Thu Jan 29 20:02:06 2026
+# [ok]

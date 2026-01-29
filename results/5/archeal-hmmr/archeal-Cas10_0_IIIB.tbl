@@ -1,0 +1,28 @@
+#                                                                --- full sequence ---- --- best 1 domain ---- --- domain number estimation ----
+# target name         accession  query name           accession    E-value  score  bias   E-value  score  bias   exp reg clu  ov env dom rep inc description of target
+# ------------------- ---------- -------------------- ---------- --------- ------ ----- --------- ------ -----   --- --- --- --- --- --- --- --- ---------------------
+AHJS01000002_141_1    -          TIGR02577            TIGR02577   2.1e-121  401.2   6.7  2.8e-121  400.8   6.7   1.2   1   0   0   1   1   1   1 Sulfolobus islandicus M.16.46 contig002, whole genome shotgun sequence.   [Sulfolobus islandicus M.16.46 | 1132505.7]
+CP050869_1007_1       -          TIGR02577            TIGR02577    3.4e-93  308.1   2.4   4.6e-93  307.7   2.4   1.2   1   0   0   1   1   1   1 CP050869_1007.1 [Saccharolobus solfataricus strain POZ149 | 2287.27]
+JAEWZK010000111_43_1  -          TIGR02577            TIGR02577    1.3e-55  184.2   0.0   2.6e-35  117.1   0.0   2.2   1   1   1   2   2   2   2 MAG: Euryarchaeota archaeon isolate OH_SFB_208 k127_971368, whole genome shotgun sequence.   [Euryarchaeota archaeon OH_SFB_208 | 2026739.722]
+JAWBBN010000024_1_1   -          TIGR02577            TIGR02577    6.2e-52  172.0   0.2   4.4e-33  109.8   0.0   2.3   2   0   0   2   2   2   2 MAG: Thermosphaera sp. isolate GMQP_201705_bins_22 GMQP_201705_bins_22_scaffold_24, whole genome shotgun sequence.   [Thermosphaera sp. GMQP_201705_bins_22 | 2831947.9]
+JAKPCO010000094_4_1   -          TIGR02577            TIGR02577    1.8e-50  167.2   1.7   5.4e-36  119.4   1.0   3.1   2   1   0   2   2   2   2 MAG: Euryarchaeota archaeon isolate JPMR_maxbin.022_sub k141_382833, whole genome shotgun sequence.   [Euryarchaeota archaeon JPMR_maxbin.022_sub | 2026739.828]
+WAKA01000071_1_1      -          TIGR02577            TIGR02577    4.8e-48  159.2   6.5   5.3e-35  116.1   0.9   3.1   2   2   0   2   2   2   2 MAG: Candidatus Heimdallarchaeota archaeon isolate S012_26_esom k151_210843, whole genome shotgun sequence.   [Candidatus Heimdallarchaeota archaeon S012_26_esom _ 2026747.189]
+BPTO01000026_6_1      -          TIGR02577            TIGR02577    4.4e-18   60.3   3.1   2.7e-16   54.4   0.1   2.5   3   0   0   3   3   3   2 MAG: Candidatus Heimdallarchaeota archaeon 8H_bin2 DNA, 8H_mb2_bin2_NODE_78, whole genome shotgun sequence.   [Candidatus Heimdallarchaeota archaeon 8H_bin2 _ 2026747.124]
+MDVT01000006_142_4    -          TIGR02577            TIGR02577    3.4e-17   57.4   0.0   3.2e-16   54.2   0.0   2.2   2   0   0   2   2   2   1 Archaeon Odin LCB_4 OdinLCB4_contig000006, whole genome shotgun sequence.   [archaeon Odin LCB_4 _ 1841599.4]
+JALWJO010000021_32_1  -          TIGR02577            TIGR02577    2.1e-16   54.8   0.0   4.6e-16   53.7   0.0   1.7   1   0   0   1   1   1   1 MAG: DPANN group archaeon isolate M17_metabat1_scaf2bin.059 M17_NODE_691_length_35747_cov_2.916199, whole genome shotgun sequence.   [DPANN group archaeon M17_metabat1_scaf2bin.059 _ 2599936.45]
+JASGVY010000088_11_4  -          TIGR02577            TIGR02577    3.2e-13   44.3   0.0   6.3e-13   43.3   0.0   1.5   1   1   0   1   1   1   1 MAG: Euryarchaeota archaeon isolate MAG97_MWBP c_000000060999, whole genome shotgun sequence.   [Euryarchaeota archaeon MAG97_MWBP | 2026739.881]
+BPTO01000082_7_4      -          TIGR02577            TIGR02577    5.5e-11   36.9   3.7   7.4e-10   33.2   0.0   3.3   2   1   0   3   3   3   1 MAG: Candidatus Heimdallarchaeota archaeon 8H_bin2 DNA, 8H_mb2_bin2_NODE_179, whole genome shotgun sequence.   [Candidatus Heimdallarchaeota archaeon 8H_bin2 _ 2026747.124]
+JAGSHN010000023_102_1 -          TIGR02577            TIGR02577    1.6e-07   25.5   0.1    0.0002   15.2   0.1   2.4   2   1   0   2   2   2   2 MAG: Candidatus Thorarchaeota archaeon isolate A361 k151_821622, whole genome shotgun sequence.   [Candidatus Thorarchaeota archaeon A361 _ 2053491.129]
+JALWRR010000043_5_4   -          TIGR02577            TIGR02577      2e-07   25.2   0.1   1.3e-06   22.4   0.0   2.2   2   0   0   2   2   2   1 MAG: Asgard group archaeon isolate M2_metabat1_scaf2bin.245 M2_NODE_15687_length_7588_cov_2.210428, whole genome shotgun sequence.   [Asgard group archaeon M2_metabat1_scaf2bin.245 _ 2591838.16]
+AHJS01000002_5_4      -          TIGR02577            TIGR02577    8.3e-06   19.8   2.5   0.00056   13.8   0.8   3.0   2   1   0   2   2   2   1 Sulfolobus islandicus M.16.46 contig002, whole genome shotgun sequence.   [Sulfolobus islandicus M.16.46 | 1132505.7]
+CP050869_451_4        -          TIGR02577            TIGR02577    9.1e-06   19.7   5.4   0.00055   13.8   2.0   3.0   2   1   0   2   2   2   2 CP050869_451.1 [Saccharolobus solfataricus strain POZ149 | 2287.27]
+#
+# Program:         hmmsearch
+# Version:         3.4 (Aug 2023)
+# Pipeline mode:   SEARCH
+# Query file:      ./data/hmm_profiles/Cas10_0_IIIB.hmm
+# Target file:     ./results/5/archealcasaa.fasta
+# Option settings: hmmsearch --tblout ./results/5/archeal-hmmr/archeal-Cas10_0_IIIB.tbl -E 1e-05 ./data/hmm_profiles/Cas10_0_IIIB.hmm ./results/5/archealcasaa.fasta 
+# Current dir:     /home/tucamar/Documents/unileipzig/01-seq/praktikum
+# Date:            Thu Jan 29 20:01:50 2026
+# [ok]

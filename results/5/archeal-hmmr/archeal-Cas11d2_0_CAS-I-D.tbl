@@ -1,0 +1,14 @@
+#                                                               --- full sequence ---- --- best 1 domain ---- --- domain number estimation ----
+# target name        accession  query name           accession    E-value  score  bias   E-value  score  bias   exp reg clu  ov env dom rep inc description of target
+#------------------- ---------- -------------------- ---------- --------- ------ ----- --------- ------ -----   --- --- --- --- --- --- --- --- ---------------------
+JAWAQK010000041_19_4 -          C19_cas11d2          -            6.2e-23   77.1   0.3   7.4e-23   76.8   0.3   1.1   1   0   0   1   1   1   1 MAG: Candidatus Thorarchaeota archaeon isolate SZTDM-2_201709_bins_98 SZTDM-2_201709_bins_98_scaffold_41, whole genome shotgun sequence.   [Candidatus Thorarchaeota archaeon SZTDM-2_201709_bins_98 _ 2053491.161]
+#
+# Program:         hmmsearch
+# Version:         3.4 (Aug 2023)
+# Pipeline mode:   SEARCH
+# Query file:      ./data/hmm_profiles/Cas11d2_0_CAS-I-D.hmm
+# Target file:     ./results/5/archealcasaa.fasta
+# Option settings: hmmsearch --tblout ./results/5/archeal-hmmr/archeal-Cas11d2_0_CAS-I-D.tbl -E 1e-05 ./data/hmm_profiles/Cas11d2_0_CAS-I-D.hmm ./results/5/archealcasaa.fasta 
+# Current dir:     /home/tucamar/Documents/unileipzig/01-seq/praktikum
+# Date:            Thu Jan 29 20:01:51 2026
+# [ok]

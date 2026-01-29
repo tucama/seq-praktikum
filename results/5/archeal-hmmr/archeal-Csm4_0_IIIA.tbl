@@ -1,0 +1,19 @@
+#                                                               --- full sequence ---- --- best 1 domain ---- --- domain number estimation ----
+# target name        accession  query name           accession    E-value  score  bias   E-value  score  bias   exp reg clu  ov env dom rep inc description of target
+#------------------- ---------- -------------------- ---------- --------- ------ ----- --------- ------ -----   --- --- --- --- --- --- --- --- ---------------------
+JASGVY010000088_8_4  -          TIGR01903            TIGR01903    3.5e-44  146.3   0.0   4.7e-44  145.9   0.0   1.2   1   0   0   1   1   1   1 MAG: Euryarchaeota archaeon isolate MAG97_MWBP c_000000060999, whole genome shotgun sequence.   [Euryarchaeota archaeon MAG97_MWBP | 2026739.881]
+BPTO01000082_4_4     -          TIGR01903            TIGR01903    3.6e-32  106.8   9.9   4.2e-32  106.6   9.9   1.0   1   0   0   1   1   1   1 MAG: Candidatus Heimdallarchaeota archaeon 8H_bin2 DNA, 8H_mb2_bin2_NODE_179, whole genome shotgun sequence.   [Candidatus Heimdallarchaeota archaeon 8H_bin2 _ 2026747.124]
+JALWJO010000021_35_1 -          TIGR01903            TIGR01903      9e-26   85.8   1.1   1.3e-25   85.3   1.1   1.2   1   0   0   1   1   1   1 MAG: DPANN group archaeon isolate M17_metabat1_scaf2bin.059 M17_NODE_691_length_35747_cov_2.916199, whole genome shotgun sequence.   [DPANN group archaeon M17_metabat1_scaf2bin.059 _ 2599936.45]
+JALWJO010000021_34_1 -          TIGR01903            TIGR01903    4.2e-11   37.7   0.3   5.6e-11   37.2   0.3   1.2   1   0   0   1   1   1   1 MAG: DPANN group archaeon isolate M17_metabat1_scaf2bin.059 M17_NODE_691_length_35747_cov_2.916199, whole genome shotgun sequence.   [DPANN group archaeon M17_metabat1_scaf2bin.059 _ 2599936.45]
+JASGVY010000088_9_4  -          TIGR01903            TIGR01903    7.5e-10   33.5   0.0     1e-09   33.1   0.0   1.1   1   0   0   1   1   1   1 MAG: Euryarchaeota archaeon isolate MAG97_MWBP c_000000060999, whole genome shotgun sequence.   [Euryarchaeota archaeon MAG97_MWBP | 2026739.881]
+JALWRR010000043_2_4  -          TIGR01903            TIGR01903    2.3e-08   28.6   0.1     3e-08   28.3   0.1   1.2   1   0   0   1   1   1   1 MAG: Asgard group archaeon isolate M2_metabat1_scaf2bin.245 M2_NODE_15687_length_7588_cov_2.210428, whole genome shotgun sequence.   [Asgard group archaeon M2_metabat1_scaf2bin.245 _ 2591838.16]
+#
+# Program:         hmmsearch
+# Version:         3.4 (Aug 2023)
+# Pipeline mode:   SEARCH
+# Query file:      ./data/hmm_profiles/Csm4_0_IIIA.hmm
+# Target file:     ./results/5/archealcasaa.fasta
+# Option settings: hmmsearch --tblout ./results/5/archeal-hmmr/archeal-Csm4_0_IIIA.tbl -E 1e-05 ./data/hmm_profiles/Csm4_0_IIIA.hmm ./results/5/archealcasaa.fasta 
+# Current dir:     /home/tucamar/Documents/unileipzig/01-seq/praktikum
+# Date:            Thu Jan 29 20:02:15 2026
+# [ok]

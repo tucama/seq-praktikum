@@ -1,0 +1,25 @@
+#                                                                --- full sequence ---- --- best 1 domain ---- --- domain number estimation ----
+# target name         accession  query name           accession    E-value  score  bias   E-value  score  bias   exp reg clu  ov env dom rep inc description of target
+# ------------------- ---------- -------------------- ---------- --------- ------ ----- --------- ------ -----   --- --- --- --- --- --- --- --- ---------------------
+CP031156_140_4        -          icity0012            -           2.4e-153  504.6   0.1  2.7e-153  504.5   0.1   1.0   1   0   0   1   1   1   1 CP031156_140.1 [Metallosphaera prunae strain Ron 12/II | 47304.5]
+AHJS01000002_2_4      -          icity0012            -            1.1e-34  115.5   1.7   1.7e-33  111.6   1.7   2.0   1   1   0   1   1   1   1 Sulfolobus islandicus M.16.46 contig002, whole genome shotgun sequence.   [Sulfolobus islandicus M.16.46 | 1132505.7]
+CP050869_448_4        -          icity0012            -            3.5e-32  107.3   1.8   1.9e-31  104.9   1.8   1.8   1   1   0   1   1   1   1 CP050869_448.1 [Saccharolobus solfataricus strain POZ149 | 2287.27]
+JAWBBN010000015_7_1   -          icity0012            -            1.3e-14   49.7   0.0   2.8e-14   48.6   0.0   1.4   1   1   0   1   1   1   1 MAG: Thermosphaera sp. isolate GMQP_201705_bins_22 GMQP_201705_bins_22_scaffold_15, whole genome shotgun sequence.   [Thermosphaera sp. GMQP_201705_bins_22 | 2831947.9]
+MDVT01000006_138_4    -          icity0012            -            4.1e-07   25.1   0.0   0.00036   15.4   0.0   2.1   2   0   0   2   2   2   2 Archaeon Odin LCB_4 OdinLCB4_contig000006, whole genome shotgun sequence.   [archaeon Odin LCB_4 _ 1841599.4]
+JAWBBN010000015_2_1   -          icity0012            -            9.2e-07   23.9   0.0   3.7e-05   18.7   0.0   2.1   1   1   1   2   2   2   1 MAG: Thermosphaera sp. isolate GMQP_201705_bins_22 GMQP_201705_bins_22_scaffold_15, whole genome shotgun sequence.   [Thermosphaera sp. GMQP_201705_bins_22 | 2831947.9]
+AHJS01000002_4_4      -          icity0012            -            1.4e-06   23.3   0.0   2.9e-06   22.3   0.0   1.4   1   1   0   1   1   1   1 Sulfolobus islandicus M.16.46 contig002, whole genome shotgun sequence.   [Sulfolobus islandicus M.16.46 | 1132505.7]
+JAWBBN010000015_5_1   -          icity0012            -            2.7e-06   22.4   0.0   2.3e-05   19.4   0.0   2.0   1   1   1   2   2   2   1 MAG: Thermosphaera sp. isolate GMQP_201705_bins_22 GMQP_201705_bins_22_scaffold_15, whole genome shotgun sequence.   [Thermosphaera sp. GMQP_201705_bins_22 | 2831947.9]
+AHJS01000002_8_4      -          icity0012            -            3.1e-06   22.2   0.3    0.0039   12.0   0.0   2.7   1   1   1   3   3   3   2 Sulfolobus islandicus M.16.46 contig002, whole genome shotgun sequence.   [Sulfolobus islandicus M.16.46 | 1132505.7]
+JALWRR010000043_2_4   -          icity0012            -            4.1e-06   21.8   0.0   2.5e-05   19.2   0.0   1.8   1   1   1   2   2   2   1 MAG: Asgard group archaeon isolate M2_metabat1_scaf2bin.245 M2_NODE_15687_length_7588_cov_2.210428, whole genome shotgun sequence.   [Asgard group archaeon M2_metabat1_scaf2bin.245 _ 2591838.16]
+CP050869_450_4        -          icity0012            -            4.4e-06   21.7   0.0   7.3e-06   21.0   0.0   1.5   1   0   0   1   1   1   1 CP050869_450.1 [Saccharolobus solfataricus strain POZ149 | 2287.27]
+CP050869_454_4        -          icity0012            -            7.6e-06   20.9   0.1    0.0055   11.5   0.0   2.2   1   1   1   2   2   2   2 CP050869_454.1 [Saccharolobus solfataricus strain POZ149 | 2287.27]
+#
+# Program:         hmmsearch
+# Version:         3.4 (Aug 2023)
+# Pipeline mode:   SEARCH
+# Query file:      ./data/hmm_profiles/Csm3gr7_9_CAS-III-A-III-D.hmm
+# Target file:     ./results/5/archealcasaa.fasta
+# Option settings: hmmsearch --tblout ./results/5/archeal-hmmr/archeal-Csm3gr7_9_CAS-III-A-III-D.tbl -E 1e-05 ./data/hmm_profiles/Csm3gr7_9_CAS-III-A-III-D.hmm ./results/5/archealcasaa.fasta 
+# Current dir:     /home/tucamar/Documents/unileipzig/01-seq/praktikum
+# Date:            Thu Jan 29 20:02:15 2026
+# [ok]

@@ -1,0 +1,15 @@
+#                                                               --- full sequence ---- --- best 1 domain ---- --- domain number estimation ----
+# target name        accession  query name           accession    E-value  score  bias   E-value  score  bias   exp reg clu  ov env dom rep inc description of target
+#------------------- ---------- -------------------- ---------- --------- ------ ----- --------- ------ -----   --- --- --- --- --- --- --- --- ---------------------
+JAEWXF010000028_93_4 -          TIGR01863            TIGR01863   2.3e-129  427.5   0.0  2.6e-129  427.3   0.0   1.0   1   0   0   1   1   1   1 MAG: Euryarchaeota archaeon isolate OH_SFB_127 k127_638371, whole genome shotgun sequence.   [Euryarchaeota archaeon OH_SFB_127 | 2026739.683]
+JAEWZK010000068_6_1  -          TIGR01863            TIGR01863   7.4e-100  330.1   0.0  9.1e-100  329.8   0.0   1.0   1   0   0   1   1   1   1 MAG: Euryarchaeota archaeon isolate OH_SFB_208 k127_164743, whole genome shotgun sequence.   [Euryarchaeota archaeon OH_SFB_208 | 2026739.722]
+#
+# Program:         hmmsearch
+# Version:         3.4 (Aug 2023)
+# Pipeline mode:   SEARCH
+# Query file:      ./data/hmm_profiles/Cas8c_0_IC.hmm
+# Target file:     ./results/5/archealcasaa.fasta
+# Option settings: hmmsearch --tblout ./results/5/archeal-hmmr/archeal-Cas8c_0_IC.tbl -E 1e-05 ./data/hmm_profiles/Cas8c_0_IC.hmm ./results/5/archealcasaa.fasta 
+# Current dir:     /home/tucamar/Documents/unileipzig/01-seq/praktikum
+# Date:            Thu Jan 29 20:02:07 2026
+# [ok]

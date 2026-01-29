@@ -1,0 +1,26 @@
+#                                                                --- full sequence ---- --- best 1 domain ---- --- domain number estimation ----
+# target name         accession  query name           accession    E-value  score  bias   E-value  score  bias   exp reg clu  ov env dom rep inc description of target
+# ------------------- ---------- -------------------- ---------- --------- ------ ----- --------- ------ -----   --- --- --- --- --- --- --- --- ---------------------
+JAGSHN010000023_112_4 -          TIGR01895            TIGR01895    4.1e-36  119.6   0.0   4.9e-36  119.3   0.0   1.1   1   0   0   1   1   1   1 MAG: Candidatus Thorarchaeota archaeon isolate A361 k151_821622, whole genome shotgun sequence.   [Candidatus Thorarchaeota archaeon A361 _ 2053491.129]
+JAWAQK010000072_4_1   -          TIGR01895            TIGR01895    1.9e-34  114.1   0.0   2.2e-34  113.9   0.0   1.0   1   0   0   1   1   1   1 MAG: Candidatus Thorarchaeota archaeon isolate SZTDM-2_201709_bins_98 SZTDM-2_201709_bins_98_scaffold_72, whole genome shotgun sequence.   [Candidatus Thorarchaeota archaeon SZTDM-2_201709_bins_98 _ 2053491.161]
+WANZ01000015_2_4      -          TIGR01895            TIGR01895    1.7e-29   97.9   0.1   2.1e-29   97.6   0.1   1.2   1   0   0   1   1   1   1 MAG: Candidatus Diapherotrites archaeon isolate S141_145_esom k151_178079, whole genome shotgun sequence.   [Candidatus Diapherotrites archaeon S141_145_esom _ 2026736.121]
+JASGVY010000048_3_4   -          TIGR01895            TIGR01895    3.2e-28   93.8   0.0   3.9e-28   93.5   0.0   1.1   1   0   0   1   1   1   1 MAG: Euryarchaeota archaeon isolate MAG97_MWBP c_000000030913, whole genome shotgun sequence.   [Euryarchaeota archaeon MAG97_MWBP | 2026739.881]
+WAKA01000065_3_1      -          TIGR01895            TIGR01895    2.5e-24   81.1   0.0     3e-24   80.8   0.0   1.0   1   0   0   1   1   1   1 MAG: Candidatus Heimdallarchaeota archaeon isolate S012_26_esom k151_195352, whole genome shotgun sequence.   [Candidatus Heimdallarchaeota archaeon S012_26_esom _ 2026747.189]
+JAEWZJ010000009_33_4  -          TIGR01895            TIGR01895    4.6e-19   63.9   0.0   5.2e-19   63.7   0.0   1.1   1   0   0   1   1   1   1 MAG: Euryarchaeota archaeon isolate OH_SFB_207 k127_1057020, whole genome shotgun sequence.   [Euryarchaeota archaeon OH_SFB_207 | 2026739.682]
+CP050869_473_4        -          TIGR01895            TIGR01895    5.5e-08   27.6   0.5   1.1e-05   20.1   0.1   2.3   2   0   0   2   2   2   2 CP050869_473.1 [Saccharolobus solfataricus strain POZ149 | 2287.27]
+AHJS01000001_960_1    -          TIGR01895            TIGR01895    1.7e-07   26.0   1.2     3e-05   18.7   0.3   2.5   2   1   0   2   2   2   2 Sulfolobus islandicus M.16.46 contig001, whole genome shotgun sequence.   [Sulfolobus islandicus M.16.46 | 1132505.7]
+WAKA01000004_17_1     -          TIGR01895            TIGR01895    5.4e-07   24.4   1.7   1.8e-05   19.4   0.1   2.3   2   0   0   2   2   2   1 MAG: Candidatus Heimdallarchaeota archaeon isolate S012_26_esom k151_108024, whole genome shotgun sequence.   [Candidatus Heimdallarchaeota archaeon S012_26_esom _ 2026747.189]
+JALWRR010000147_3_4   -          TIGR01895            TIGR01895    1.2e-06   23.3   4.5   5.4e-05   17.8   0.2   2.1   2   0   0   2   2   2   2 MAG: Asgard group archaeon isolate M2_metabat1_scaf2bin.245 M2_NODE_49652_length_3810_cov_2.244638, whole genome shotgun sequence.   [Asgard group archaeon M2_metabat1_scaf2bin.245 _ 2591838.16]
+JAACQH010000066_3_1   -          TIGR01895            TIGR01895    1.3e-06   23.1   2.9     4e-06   21.6   2.9   1.7   1   1   0   1   1   1   1 JAACQH010000066_3.1 [Candidatus Altiarchaeum hamiconexum strain CG_2015-04_33_537 _ 1803513.5]
+JAACVF010000037_3_1   -          TIGR01895            TIGR01895    1.3e-06   23.1   2.9     4e-06   21.6   2.9   1.7   1   1   0   1   1   1   1 JAACVF010000037_3.1 [Candidatus Altiarchaeum hamiconexum strain CG_2015-01_33_1645 _ 1803513.3]
+WAKA01000049_7_1      -          TIGR01895            TIGR01895    4.7e-06   21.3   0.1   3.3e-05   18.6   0.1   2.0   1   1   0   1   1   1   1 MAG: Candidatus Heimdallarchaeota archaeon isolate S012_26_esom k151_173759, whole genome shotgun sequence.   [Candidatus Heimdallarchaeota archaeon S012_26_esom _ 2026747.189]
+#
+# Program:         hmmsearch
+# Version:         3.4 (Aug 2023)
+# Pipeline mode:   SEARCH
+# Query file:      ./data/hmm_profiles/Cas5_0_IB.hmm
+# Target file:     ./results/5/archealcasaa.fasta
+# Option settings: hmmsearch --tblout ./results/5/archeal-hmmr/archeal-Cas5_0_IB.tbl -E 1e-05 ./data/hmm_profiles/Cas5_0_IB.hmm ./results/5/archealcasaa.fasta 
+# Current dir:     /home/tucamar/Documents/unileipzig/01-seq/praktikum
+# Date:            Thu Jan 29 20:02:01 2026
+# [ok]

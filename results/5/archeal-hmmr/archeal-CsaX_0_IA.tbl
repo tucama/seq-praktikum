@@ -1,0 +1,19 @@
+#                                                               --- full sequence ---- --- best 1 domain ---- --- domain number estimation ----
+# target name        accession  query name           accession    E-value  score  bias   E-value  score  bias   exp reg clu  ov env dom rep inc description of target
+#------------------- ---------- -------------------- ---------- --------- ------ ----- --------- ------ -----   --- --- --- --- --- --- --- --- ---------------------
+CP031156_172_1       -          TIGR03876            TIGR03876   7.4e-150  492.8   0.0  9.1e-150  492.5   0.0   1.1   1   0   0   1   1   1   1 CP031156_172.1 [Metallosphaera prunae strain Ron 12/II | 47304.5]
+CP050869_443_1       -          TIGR03876            TIGR03876   1.1e-149  492.3   0.2  1.3e-149  492.0   0.2   1.1   1   0   0   1   1   1   1 CP050869_443.1 [Saccharolobus solfataricus strain POZ149 | 2287.27]
+CP050869_1018_1      -          TIGR03876            TIGR03876   1.2e-145  479.0   0.1  1.4e-145  478.8   0.1   1.0   1   0   0   1   1   1   1 CP050869_1018.1 [Saccharolobus solfataricus strain POZ149 | 2287.27]
+AHJR01000001_907_1   -          TIGR03876            TIGR03876   9.3e-145  476.1   0.1  1.1e-144  475.8   0.1   1.1   1   0   0   1   1   1   1 Sulfolobus islandicus M.16.43 chromosome, whole genome shotgun sequence.   [Sulfolobus islandicus M.16.43 | 1132504.5]
+AHJS01000002_39_1    -          TIGR03876            TIGR03876   9.3e-145  476.1   0.1  1.1e-144  475.8   0.1   1.1   1   0   0   1   1   1   1 Sulfolobus islandicus M.16.46 contig002, whole genome shotgun sequence.   [Sulfolobus islandicus M.16.46 | 1132505.7]
+JAWBBN010000027_1_4  -          TIGR03876            TIGR03876    3.7e-23   77.2   0.0   6.1e-23   76.4   0.0   1.3   1   0   0   1   1   1   1 MAG: Thermosphaera sp. isolate GMQP_201705_bins_22 GMQP_201705_bins_22_scaffold_27, whole genome shotgun sequence.   [Thermosphaera sp. GMQP_201705_bins_22 | 2831947.9]
+#
+# Program:         hmmsearch
+# Version:         3.4 (Aug 2023)
+# Pipeline mode:   SEARCH
+# Query file:      ./data/hmm_profiles/CsaX_0_IA.hmm
+# Target file:     ./results/5/archealcasaa.fasta
+# Option settings: hmmsearch --tblout ./results/5/archeal-hmmr/archeal-CsaX_0_IA.tbl -E 1e-05 ./data/hmm_profiles/CsaX_0_IA.hmm ./results/5/archealcasaa.fasta 
+# Current dir:     /home/tucamar/Documents/unileipzig/01-seq/praktikum
+# Date:            Thu Jan 29 20:02:11 2026
+# [ok]

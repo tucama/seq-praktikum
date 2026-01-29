@@ -1,0 +1,18 @@
+#                                                               --- full sequence ---- --- best 1 domain ---- --- domain number estimation ----
+# target name        accession  query name           accession    E-value  score  bias   E-value  score  bias   exp reg clu  ov env dom rep inc description of target
+#------------------- ---------- -------------------- ---------- --------- ------ ----- --------- ------ -----   --- --- --- --- --- --- --- --- ---------------------
+JASGVY010000088_8_4  -          mkCas0089            -            2.4e-24   81.2   0.0   3.9e-24   80.5   0.0   1.3   1   1   0   1   1   1   1 MAG: Euryarchaeota archaeon isolate MAG97_MWBP c_000000060999, whole genome shotgun sequence.   [Euryarchaeota archaeon MAG97_MWBP | 2026739.881]
+BPTO01000082_4_4     -          mkCas0089            -            7.8e-17   56.5   0.7   1.1e-16   56.0   0.7   1.3   1   0   0   1   1   1   1 MAG: Candidatus Heimdallarchaeota archaeon 8H_bin2 DNA, 8H_mb2_bin2_NODE_179, whole genome shotgun sequence.   [Candidatus Heimdallarchaeota archaeon 8H_bin2 _ 2026747.124]
+JALWJO010000021_35_1 -          mkCas0089            -            3.5e-10   34.6   0.0   4.3e-07   24.5   0.0   2.3   2   1   0   2   2   2   2 MAG: DPANN group archaeon isolate M17_metabat1_scaf2bin.059 M17_NODE_691_length_35747_cov_2.916199, whole genome shotgun sequence.   [DPANN group archaeon M17_metabat1_scaf2bin.059 _ 2599936.45]
+JALWRR010000043_2_4  -          mkCas0089            -            1.5e-06   22.7   0.1   2.1e-06   22.2   0.1   1.1   1   0   0   1   1   1   1 MAG: Asgard group archaeon isolate M2_metabat1_scaf2bin.245 M2_NODE_15687_length_7588_cov_2.210428, whole genome shotgun sequence.   [Asgard group archaeon M2_metabat1_scaf2bin.245 _ 2591838.16]
+AHJS01000002_157_1   -          mkCas0089            -            3.3e-06   21.6   0.0   5.6e-06   20.8   0.0   1.4   1   0   0   1   1   1   1 Sulfolobus islandicus M.16.46 contig002, whole genome shotgun sequence.   [Sulfolobus islandicus M.16.46 | 1132505.7]
+#
+# Program:         hmmsearch
+# Version:         3.4 (Aug 2023)
+# Pipeline mode:   SEARCH
+# Query file:      ./data/hmm_profiles/Csm4gr5_0_CAS-III-A-III-D.hmm
+# Target file:     ./results/5/archealcasaa.fasta
+# Option settings: hmmsearch --tblout ./results/5/archeal-hmmr/archeal-Csm4gr5_0_CAS-III-A-III-D.tbl -E 1e-05 ./data/hmm_profiles/Csm4gr5_0_CAS-III-A-III-D.hmm ./results/5/archealcasaa.fasta 
+# Current dir:     /home/tucamar/Documents/unileipzig/01-seq/praktikum
+# Date:            Thu Jan 29 20:02:15 2026
+# [ok]

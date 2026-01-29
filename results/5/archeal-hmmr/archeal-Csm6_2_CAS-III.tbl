@@ -1,0 +1,15 @@
+#                                                               --- full sequence ---- --- best 1 domain ---- --- domain number estimation ----
+# target name        accession  query name           accession    E-value  score  bias   E-value  score  bias   exp reg clu  ov env dom rep inc description of target
+#------------------- ---------- -------------------- ---------- --------- ------ ----- --------- ------ -----   --- --- --- --- --- --- --- --- ---------------------
+CP050869_479_4       -          cd09742              -            4.2e-45  148.4   0.0   5.6e-45  148.0   0.0   1.2   1   0   0   1   1   1   1 CP050869_479.1 [Saccharolobus solfataricus strain POZ149 | 2287.27]
+JALWJO010000021_26_1 -          cd09742              -            5.3e-07   24.2   0.0   9.4e-07   23.4   0.0   1.5   1   1   0   1   1   1   1 MAG: DPANN group archaeon isolate M17_metabat1_scaf2bin.059 M17_NODE_691_length_35747_cov_2.916199, whole genome shotgun sequence.   [DPANN group archaeon M17_metabat1_scaf2bin.059 _ 2599936.45]
+#
+# Program:         hmmsearch
+# Version:         3.4 (Aug 2023)
+# Pipeline mode:   SEARCH
+# Query file:      ./data/hmm_profiles/Csm6_2_CAS-III.hmm
+# Target file:     ./results/5/archealcasaa.fasta
+# Option settings: hmmsearch --tblout ./results/5/archeal-hmmr/archeal-Csm6_2_CAS-III.tbl -E 1e-05 ./data/hmm_profiles/Csm6_2_CAS-III.hmm ./results/5/archealcasaa.fasta 
+# Current dir:     /home/tucamar/Documents/unileipzig/01-seq/praktikum
+# Date:            Thu Jan 29 20:02:16 2026
+# [ok]

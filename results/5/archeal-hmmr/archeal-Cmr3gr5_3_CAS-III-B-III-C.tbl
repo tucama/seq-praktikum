@@ -1,0 +1,20 @@
+#                                                               --- full sequence ---- --- best 1 domain ---- --- domain number estimation ----
+# target name        accession  query name           accession    E-value  score  bias   E-value  score  bias   exp reg clu  ov env dom rep inc description of target
+#------------------- ---------- -------------------- ---------- --------- ------ ----- --------- ------ -----   --- --- --- --- --- --- --- --- ---------------------
+CP050869_1008_1      -          cd09656              -            7.2e-75  247.3   2.7   1.6e-73  242.9   2.7   2.0   1   1   0   1   1   1   1 CP050869_1008.1 [Saccharolobus solfataricus strain POZ149 | 2287.27]
+AHJS01000002_142_1   -          cd09656              -            7.2e-42  138.8   0.7   4.1e-40  133.1   0.7   2.2   1   1   0   1   1   1   1 Sulfolobus islandicus M.16.46 contig002, whole genome shotgun sequence.   [Sulfolobus islandicus M.16.46 | 1132505.7]
+JAEWZK010000111_44_1 -          cd09656              -            1.4e-30  101.8   0.0   3.5e-30  100.4   0.0   1.6   1   1   0   1   1   1   1 MAG: Euryarchaeota archaeon isolate OH_SFB_208 k127_971368, whole genome shotgun sequence.   [Euryarchaeota archaeon OH_SFB_208 | 2026739.722]
+WAKA01000071_2_1     -          cd09656              -            3.9e-23   77.3   0.0   4.8e-23   77.0   0.0   1.1   1   0   0   1   1   1   1 MAG: Candidatus Heimdallarchaeota archaeon isolate S012_26_esom k151_210843, whole genome shotgun sequence.   [Candidatus Heimdallarchaeota archaeon S012_26_esom _ 2026747.189]
+JAKPCO010000094_5_1  -          cd09656              -              1e-22   75.9   0.0   1.4e-22   75.5   0.0   1.2   1   0   0   1   1   1   1 MAG: Euryarchaeota archaeon isolate JPMR_maxbin.022_sub k141_382833, whole genome shotgun sequence.   [Euryarchaeota archaeon JPMR_maxbin.022_sub | 2026739.828]
+JALWRR010000054_7_4  -          cd09656              -            2.5e-14   48.3   0.9   4.6e-14   47.5   0.9   1.4   1   1   0   1   1   1   1 MAG: Asgard group archaeon isolate M2_metabat1_scaf2bin.245 M2_NODE_17319_length_7154_cov_2.482425, whole genome shotgun sequence.   [Asgard group archaeon M2_metabat1_scaf2bin.245 _ 2591838.16]
+JAWBBN010000024_2_1  -          cd09656              -            9.6e-07   23.4   0.0   0.00049   14.5   0.0   2.9   2   1   0   2   2   2   2 MAG: Thermosphaera sp. isolate GMQP_201705_bins_22 GMQP_201705_bins_22_scaffold_24, whole genome shotgun sequence.   [Thermosphaera sp. GMQP_201705_bins_22 | 2831947.9]
+#
+# Program:         hmmsearch
+# Version:         3.4 (Aug 2023)
+# Pipeline mode:   SEARCH
+# Query file:      ./data/hmm_profiles/Cmr3gr5_3_CAS-III-B-III-C.hmm
+# Target file:     ./results/5/archealcasaa.fasta
+# Option settings: hmmsearch --tblout ./results/5/archeal-hmmr/archeal-Cmr3gr5_3_CAS-III-B-III-C.tbl -E 1e-05 ./data/hmm_profiles/Cmr3gr5_3_CAS-III-B-III-C.hmm ./results/5/archealcasaa.fasta 
+# Current dir:     /home/tucamar/Documents/unileipzig/01-seq/praktikum
+# Date:            Thu Jan 29 20:02:09 2026
+# [ok]

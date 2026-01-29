@@ -1,0 +1,17 @@
+#                                                                --- full sequence ---- --- best 1 domain ---- --- domain number estimation ----
+# target name         accession  query name           accession    E-value  score  bias   E-value  score  bias   exp reg clu  ov env dom rep inc description of target
+# ------------------- ---------- -------------------- ---------- --------- ------ ----- --------- ------ -----   --- --- --- --- --- --- --- --- ---------------------
+JASGVY010000088_6_4   -          cd09668              -            7.6e-32  106.1   0.0   2.7e-31  104.3   0.0   1.8   1   1   1   2   2   2   1 MAG: Euryarchaeota archaeon isolate MAG97_MWBP c_000000060999, whole genome shotgun sequence.   [Euryarchaeota archaeon MAG97_MWBP | 2026739.881]
+JAKPCO010000094_1_1   -          cd09668              -            4.8e-25   83.9   0.0     9e-25   83.0   0.0   1.4   1   0   0   1   1   1   1 MAG: Euryarchaeota archaeon isolate JPMR_maxbin.022_sub k141_382833, whole genome shotgun sequence.   [Euryarchaeota archaeon JPMR_maxbin.022_sub | 2026739.828]
+JAGSHN010000023_100_1 -          cd09668              -            2.9e-18   61.7   0.0   4.3e-17   57.9   0.0   2.2   1   1   0   2   2   2   1 MAG: Candidatus Thorarchaeota archaeon isolate A361 k151_821622, whole genome shotgun sequence.   [Candidatus Thorarchaeota archaeon A361 _ 2053491.129]
+JALWJO010000021_29_4  -          cd09668              -            5.5e-09   31.4   0.0   1.3e-08   30.2   0.0   1.6   1   0   0   1   1   1   1 MAG: DPANN group archaeon isolate M17_metabat1_scaf2bin.059 M17_NODE_691_length_35747_cov_2.916199, whole genome shotgun sequence.   [DPANN group archaeon M17_metabat1_scaf2bin.059 _ 2599936.45]
+#
+# Program:         hmmsearch
+# Version:         3.4 (Aug 2023)
+# Pipeline mode:   SEARCH
+# Query file:      ./data/hmm_profiles/Csx1_1_CAS-III.hmm
+# Target file:     ./results/5/archealcasaa.fasta
+# Option settings: hmmsearch --tblout ./results/5/archeal-hmmr/archeal-Csx1_1_CAS-III.tbl -E 1e-05 ./data/hmm_profiles/Csx1_1_CAS-III.hmm ./results/5/archealcasaa.fasta 
+# Current dir:     /home/tucamar/Documents/unileipzig/01-seq/praktikum
+# Date:            Thu Jan 29 20:02:18 2026
+# [ok]

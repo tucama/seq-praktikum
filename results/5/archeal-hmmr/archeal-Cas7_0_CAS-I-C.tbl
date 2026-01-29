@@ -1,0 +1,29 @@
+#                                                                --- full sequence ---- --- best 1 domain ---- --- domain number estimation ----
+# target name         accession  query name           accession    E-value  score  bias   E-value  score  bias   exp reg clu  ov env dom rep inc description of target
+# ------------------- ---------- -------------------- ---------- --------- ------ ----- --------- ------ -----   --- --- --- --- --- --- --- --- ---------------------
+JAEWXF010000028_92_4  -          cd09640              -            2.6e-82  271.4   0.0   2.9e-82  271.2   0.0   1.0   1   0   0   1   1   1   1 MAG: Euryarchaeota archaeon isolate OH_SFB_127 k127_638371, whole genome shotgun sequence.   [Euryarchaeota archaeon OH_SFB_127 | 2026739.683]
+JALWRR010000147_4_4   -          cd09640              -            2.3e-74  245.3   0.8   2.8e-74  245.1   0.8   1.1   1   0   0   1   1   1   1 MAG: Asgard group archaeon isolate M2_metabat1_scaf2bin.245 M2_NODE_49652_length_3810_cov_2.244638, whole genome shotgun sequence.   [Asgard group archaeon M2_metabat1_scaf2bin.245 _ 2591838.16]
+JAEWZK010000068_7_1   -          cd09640              -            6.2e-71  234.1   0.0     7e-71  233.9   0.0   1.0   1   0   0   1   1   1   1 MAG: Euryarchaeota archaeon isolate OH_SFB_208 k127_164743, whole genome shotgun sequence.   [Euryarchaeota archaeon OH_SFB_208 | 2026739.722]
+JAACQH010000066_2_1   -          cd09640              -              1e-70  233.3   8.0     2e-70  232.4   8.0   1.4   1   1   0   1   1   1   1 JAACQH010000066_2.1 [Candidatus Altiarchaeum hamiconexum strain CG_2015-04_33_537 _ 1803513.5]
+JAACVF010000037_2_1   -          cd09640              -              1e-70  233.3   8.0     2e-70  232.4   8.0   1.4   1   1   0   1   1   1   1 JAACVF010000037_2.1 [Candidatus Altiarchaeum hamiconexum strain CG_2015-01_33_1645 _ 1803513.3]
+JAGTWQ010000046_4_1   -          cd09640              -            5.6e-69  227.7   8.8   1.2e-68  226.5   8.8   1.5   1   1   0   1   1   1   1 JAGTWQ010000046_4.1 [Candidatus Altiarchaeum sp. strain GA_1_2 _ 2817952.4]
+JAWAQK010000048_6_4   -          cd09640              -            4.2e-66  218.2   0.0   5.3e-66  217.9   0.0   1.1   1   0   0   1   1   1   1 MAG: Candidatus Thorarchaeota archaeon isolate SZTDM-2_201709_bins_98 SZTDM-2_201709_bins_98_scaffold_48, whole genome shotgun sequence.   [Candidatus Thorarchaeota archaeon SZTDM-2_201709_bins_98 _ 2053491.161]
+JAKPCO010000080_136_1 -          cd09640              -            1.2e-64  213.5   0.0   1.6e-64  213.1   0.0   1.2   1   0   0   1   1   1   1 MAG: Euryarchaeota archaeon isolate JPMR_maxbin.022_sub k141_708936, whole genome shotgun sequence.   [Euryarchaeota archaeon JPMR_maxbin.022_sub | 2026739.828]
+WAKA01000049_6_1      -          cd09640              -            1.3e-59  196.9   0.4   1.6e-59  196.6   0.4   1.0   1   0   0   1   1   1   1 MAG: Candidatus Heimdallarchaeota archaeon isolate S012_26_esom k151_173759, whole genome shotgun sequence.   [Candidatus Heimdallarchaeota archaeon S012_26_esom _ 2026747.189]
+JABCTZ010000036_333_1 -          cd09640              -            6.6e-56  184.8   0.0   8.3e-56  184.5   0.0   1.1   1   0   0   1   1   1   1 JABCTZ010000036_333.1 [Candidatus Heimdallarchaeota archaeon strain HM7_B34 _ 2026747.25]
+WAKA01000004_16_1     -          cd09640              -            2.3e-53  176.4   1.1   2.7e-53  176.2   1.1   1.0   1   0   0   1   1   1   1 MAG: Candidatus Heimdallarchaeota archaeon isolate S012_26_esom k151_108024, whole genome shotgun sequence.   [Candidatus Heimdallarchaeota archaeon S012_26_esom _ 2026747.189]
+BPTO01000082_10_4     -          cd09640              -            2.8e-49  163.1   0.1   3.2e-49  162.8   0.1   1.2   1   0   0   1   1   1   1 MAG: Candidatus Heimdallarchaeota archaeon 8H_bin2 DNA, 8H_mb2_bin2_NODE_179, whole genome shotgun sequence.   [Candidatus Heimdallarchaeota archaeon 8H_bin2 _ 2026747.124]
+JAACQH010000087_3_4   -          cd09640              -            6.3e-47  155.3   0.3   9.6e-47  154.7   0.3   1.3   1   1   0   1   1   1   1 JAACQH010000087_3.1 [Candidatus Altiarchaeum hamiconexum strain CG_2015-04_33_537 _ 1803513.5]
+JAYEGW010000042_3_1   -          cd09640              -            3.5e-39  129.9   0.6   4.3e-39  129.7   0.6   1.1   1   0   0   1   1   1   1 MAG: Euryarchaeota archaeon isolate MAG235 MAG235_42, whole genome shotgun sequence.   [Euryarchaeota archaeon MAG235 | 2026739.938]
+JAEFCZ010000084_7_4   -          cd09640              -            7.2e-35  115.8   0.4   8.3e-35  115.6   0.4   1.1   1   0   0   1   1   1   1 JAEFCZ010000084_7.1 [Nitrosopumilus sp. strain PfA | 2024843.53]
+BPTO01000318_1_1      -          cd09640              -            1.7e-21   71.9   0.0   2.1e-21   71.6   0.0   1.1   1   0   0   1   1   1   1 MAG: Candidatus Heimdallarchaeota archaeon 8H_bin2 DNA, 8H_mb2_bin2_NODE_3561, whole genome shotgun sequence.   [Candidatus Heimdallarchaeota archaeon 8H_bin2 _ 2026747.124]
+#
+# Program:         hmmsearch
+# Version:         3.4 (Aug 2023)
+# Pipeline mode:   SEARCH
+# Query file:      ./data/hmm_profiles/Cas7_0_CAS-I-C.hmm
+# Target file:     ./results/5/archealcasaa.fasta
+# Option settings: hmmsearch --tblout ./results/5/archeal-hmmr/archeal-Cas7_0_CAS-I-C.tbl -E 1e-05 ./data/hmm_profiles/Cas7_0_CAS-I-C.hmm ./results/5/archealcasaa.fasta 
+# Current dir:     /home/tucamar/Documents/unileipzig/01-seq/praktikum
+# Date:            Thu Jan 29 20:02:03 2026
+# [ok]

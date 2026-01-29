@@ -1,0 +1,18 @@
+#                                                                --- full sequence ---- --- best 1 domain ---- --- domain number estimation ----
+# target name         accession  query name           accession    E-value  score  bias   E-value  score  bias   exp reg clu  ov env dom rep inc description of target
+# ------------------- ---------- -------------------- ---------- --------- ------ ----- --------- ------ -----   --- --- --- --- --- --- --- --- ---------------------
+JASGVY010000088_6_4   -          cd09732              -            1.7e-74  246.2   0.0   2.1e-74  245.9   0.0   1.1   1   0   0   1   1   1   1 MAG: Euryarchaeota archaeon isolate MAG97_MWBP c_000000060999, whole genome shotgun sequence.   [Euryarchaeota archaeon MAG97_MWBP | 2026739.881]
+JAKPCO010000094_1_1   -          cd09732              -            4.1e-56  185.8   0.0   5.3e-56  185.4   0.0   1.2   1   0   0   1   1   1   1 MAG: Euryarchaeota archaeon isolate JPMR_maxbin.022_sub k141_382833, whole genome shotgun sequence.   [Euryarchaeota archaeon JPMR_maxbin.022_sub | 2026739.828]
+JAGSHN010000023_100_1 -          cd09732              -            9.2e-35  115.7   0.0   2.5e-34  114.2   0.0   1.8   2   1   0   2   2   2   1 MAG: Candidatus Thorarchaeota archaeon isolate A361 k151_821622, whole genome shotgun sequence.   [Candidatus Thorarchaeota archaeon A361 _ 2053491.129]
+JAGSHN010000023_97_4  -          cd09732              -            1.7e-07   26.2   0.0   6.8e-05   17.6   0.0   2.1   1   1   1   2   2   2   2 MAG: Candidatus Thorarchaeota archaeon isolate A361 k151_821622, whole genome shotgun sequence.   [Candidatus Thorarchaeota archaeon A361 _ 2053491.129]
+JALWJO010000021_29_4  -          cd09732              -            2.4e-07   25.6   0.4   2.4e-07   25.6   0.4   2.4   2   2   1   3   3   3   1 MAG: DPANN group archaeon isolate M17_metabat1_scaf2bin.059 M17_NODE_691_length_35747_cov_2.916199, whole genome shotgun sequence.   [DPANN group archaeon M17_metabat1_scaf2bin.059 _ 2599936.45]
+#
+# Program:         hmmsearch
+# Version:         3.4 (Aug 2023)
+# Pipeline mode:   SEARCH
+# Query file:      ./data/hmm_profiles/Csx1_7_CAS-III.hmm
+# Target file:     ./results/5/archealcasaa.fasta
+# Option settings: hmmsearch --tblout ./results/5/archeal-hmmr/archeal-Csx1_7_CAS-III.tbl -E 1e-05 ./data/hmm_profiles/Csx1_7_CAS-III.hmm ./results/5/archealcasaa.fasta 
+# Current dir:     /home/tucamar/Documents/unileipzig/01-seq/praktikum
+# Date:            Thu Jan 29 20:02:19 2026
+# [ok]

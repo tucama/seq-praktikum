@@ -1,0 +1,14 @@
+#                                                               --- full sequence ---- --- best 1 domain ---- --- domain number estimation ----
+# target name        accession  query name           accession    E-value  score  bias   E-value  score  bias   exp reg clu  ov env dom rep inc description of target
+#------------------- ---------- -------------------- ---------- --------- ------ ----- --------- ------ -----   --- --- --- --- --- --- --- --- ---------------------
+AE017199_19_1        -          mkCas0158            -           1.9e-145  479.2  19.4  1.9e-145  479.2  19.4   2.0   2   0   0   2   2   2   2 Nanoarchaeum equitans Kin4-M, complete genome.   [Nanoarchaeum equitans Kin4-M _ 228908.8]
+#
+# Program:         hmmsearch
+# Version:         3.4 (Aug 2023)
+# Pipeline mode:   SEARCH
+# Query file:      ./data/hmm_profiles/Cas8b7_0_CAS-I-B.hmm
+# Target file:     ./results/5/archealcasaa.fasta
+# Option settings: hmmsearch --tblout ./results/5/archeal-hmmr/archeal-Cas8b7_0_CAS-I-B.tbl -E 1e-05 ./data/hmm_profiles/Cas8b7_0_CAS-I-B.hmm ./results/5/archealcasaa.fasta 
+# Current dir:     /home/tucamar/Documents/unileipzig/01-seq/praktikum
+# Date:            Thu Jan 29 20:02:06 2026
+# [ok]

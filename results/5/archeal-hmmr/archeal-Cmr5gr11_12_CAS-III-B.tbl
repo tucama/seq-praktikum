@@ -1,0 +1,17 @@
+#                                                               --- full sequence ---- --- best 1 domain ---- --- domain number estimation ----
+# target name        accession  query name           accession    E-value  score  bias   E-value  score  bias   exp reg clu  ov env dom rep inc description of target
+#------------------- ---------- -------------------- ---------- --------- ------ ----- --------- ------ -----   --- --- --- --- --- --- --- --- ---------------------
+JAWBBN010000024_4_1  -          mkCas0190            -            1.1e-38  127.2   0.4   1.2e-38  127.1   0.4   1.0   1   0   0   1   1   1   1 MAG: Thermosphaera sp. isolate GMQP_201705_bins_22 GMQP_201705_bins_22_scaffold_24, whole genome shotgun sequence.   [Thermosphaera sp. GMQP_201705_bins_22 | 2831947.9]
+CP050869_1004_1      -          mkCas0190            -            2.3e-14   48.4   0.4   5.8e-14   47.1   0.4   1.6   1   1   0   1   1   1   1 CP050869_1004.1 [Saccharolobus solfataricus strain POZ149 | 2287.27]
+AHJS01000002_137_1   -          mkCas0190            -            9.4e-10   33.5   0.1   1.4e-06   23.2   0.0   2.0   1   1   1   2   2   2   2 Sulfolobus islandicus M.16.46 contig002, whole genome shotgun sequence.   [Sulfolobus islandicus M.16.46 | 1132505.7]
+WAKA01000071_4_1     -          mkCas0190            -            1.3e-07   26.5   0.2   1.1e-05   20.3   0.2   2.0   1   1   0   1   1   1   1 MAG: Candidatus Heimdallarchaeota archaeon isolate S012_26_esom k151_210843, whole genome shotgun sequence.   [Candidatus Heimdallarchaeota archaeon S012_26_esom _ 2026747.189]
+#
+# Program:         hmmsearch
+# Version:         3.4 (Aug 2023)
+# Pipeline mode:   SEARCH
+# Query file:      ./data/hmm_profiles/Cmr5gr11_12_CAS-III-B.hmm
+# Target file:     ./results/5/archealcasaa.fasta
+# Option settings: hmmsearch --tblout ./results/5/archeal-hmmr/archeal-Cmr5gr11_12_CAS-III-B.tbl -E 1e-05 ./data/hmm_profiles/Cmr5gr11_12_CAS-III-B.hmm ./results/5/archealcasaa.fasta 
+# Current dir:     /home/tucamar/Documents/unileipzig/01-seq/praktikum
+# Date:            Thu Jan 29 20:02:10 2026
+# [ok]

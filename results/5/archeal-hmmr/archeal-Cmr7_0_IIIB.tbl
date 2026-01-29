@@ -1,0 +1,14 @@
+#                                                               --- full sequence ---- --- best 1 domain ---- --- domain number estimation ----
+# target name        accession  query name           accession    E-value  score  bias   E-value  score  bias   exp reg clu  ov env dom rep inc description of target
+#------------------- ---------- -------------------- ---------- --------- ------ ----- --------- ------ -----   --- --- --- --- --- --- --- --- ---------------------
+CP050869_1002_1      -          cmr7_IIIB_maka       -            5.4e-60  197.5  10.6     6e-60  197.3  10.6   1.0   1   0   0   1   1   1   1 CP050869_1002.1 [Saccharolobus solfataricus strain POZ149 | 2287.27]
+#
+# Program:         hmmsearch
+# Version:         3.4 (Aug 2023)
+# Pipeline mode:   SEARCH
+# Query file:      ./data/hmm_profiles/Cmr7_0_IIIB.hmm
+# Target file:     ./results/5/archealcasaa.fasta
+# Option settings: hmmsearch --tblout ./results/5/archeal-hmmr/archeal-Cmr7_0_IIIB.tbl -E 1e-05 ./data/hmm_profiles/Cmr7_0_IIIB.hmm ./results/5/archealcasaa.fasta 
+# Current dir:     /home/tucamar/Documents/unileipzig/01-seq/praktikum
+# Date:            Thu Jan 29 20:02:11 2026
+# [ok]

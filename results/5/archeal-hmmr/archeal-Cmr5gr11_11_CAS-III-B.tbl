@@ -1,0 +1,18 @@
+#                                                               --- full sequence ---- --- best 1 domain ---- --- domain number estimation ----
+# target name        accession  query name           accession    E-value  score  bias   E-value  score  bias   exp reg clu  ov env dom rep inc description of target
+#------------------- ---------- -------------------- ---------- --------- ------ ----- --------- ------ -----   --- --- --- --- --- --- --- --- ---------------------
+CP050869_1004_1      -          mkCas0172            -            3.3e-53  175.0   8.3   3.5e-53  174.9   8.3   1.0   1   0   0   1   1   1   1 CP050869_1004.1 [Saccharolobus solfataricus strain POZ149 | 2287.27]
+AHJS01000002_137_1   -          mkCas0172            -            2.4e-18   61.7   4.2   2.9e-18   61.4   4.2   1.1   1   0   0   1   1   1   1 Sulfolobus islandicus M.16.46 contig002, whole genome shotgun sequence.   [Sulfolobus islandicus M.16.46 | 1132505.7]
+CP050869_360_1       -          mkCas0172            -            2.6e-16   55.0   0.0   3.3e-16   54.7   0.0   1.0   1   0   0   1   1   1   1 CP050869_360.1 [Saccharolobus solfataricus strain POZ149 | 2287.27]
+JAWBBN010000024_4_1  -          mkCas0172            -            4.1e-11   38.2   1.2   5.4e-11   37.8   1.2   1.2   1   0   0   1   1   1   1 MAG: Thermosphaera sp. isolate GMQP_201705_bins_22 GMQP_201705_bins_22_scaffold_24, whole genome shotgun sequence.   [Thermosphaera sp. GMQP_201705_bins_22 | 2831947.9]
+JALWRR010000054_5_4  -          mkCas0172            -              6e-08   27.9   4.2   8.2e-08   27.4   4.2   1.2   1   0   0   1   1   1   1 MAG: Asgard group archaeon isolate M2_metabat1_scaf2bin.245 M2_NODE_17319_length_7154_cov_2.482425, whole genome shotgun sequence.   [Asgard group archaeon M2_metabat1_scaf2bin.245 _ 2591838.16]
+#
+# Program:         hmmsearch
+# Version:         3.4 (Aug 2023)
+# Pipeline mode:   SEARCH
+# Query file:      ./data/hmm_profiles/Cmr5gr11_11_CAS-III-B.hmm
+# Target file:     ./results/5/archealcasaa.fasta
+# Option settings: hmmsearch --tblout ./results/5/archeal-hmmr/archeal-Cmr5gr11_11_CAS-III-B.tbl -E 1e-05 ./data/hmm_profiles/Cmr5gr11_11_CAS-III-B.hmm ./results/5/archealcasaa.fasta 
+# Current dir:     /home/tucamar/Documents/unileipzig/01-seq/praktikum
+# Date:            Thu Jan 29 20:02:10 2026
+# [ok]

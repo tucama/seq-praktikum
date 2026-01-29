@@ -1,0 +1,19 @@
+#                                                               --- full sequence ---- --- best 1 domain ---- --- domain number estimation ----
+# target name        accession  query name           accession    E-value  score  bias   E-value  score  bias   exp reg clu  ov env dom rep inc description of target
+#------------------- ---------- -------------------- ---------- --------- ------ ----- --------- ------ -----   --- --- --- --- --- --- --- --- ---------------------
+JAWBBN010000015_10_1 -          icity0100            -            2.6e-44  146.9   0.0   4.8e-43  142.7   0.0   2.0   1   1   0   1   1   1   1 MAG: Thermosphaera sp. isolate GMQP_201705_bins_22 GMQP_201705_bins_22_scaffold_15, whole genome shotgun sequence.   [Thermosphaera sp. GMQP_201705_bins_22 | 2831947.9]
+JALWJO010000021_29_4 -          icity0100            -            1.7e-37  124.4  18.8   2.9e-37  123.7  13.2   2.0   2   0   0   2   2   2   2 MAG: DPANN group archaeon isolate M17_metabat1_scaf2bin.059 M17_NODE_691_length_35747_cov_2.916199, whole genome shotgun sequence.   [DPANN group archaeon M17_metabat1_scaf2bin.059 _ 2599936.45]
+CP031156_156_4       -          icity0100            -            2.6e-31  104.0   0.5   4.3e-31  103.3   0.5   1.3   1   0   0   1   1   1   1 CP031156_156.1 [Metallosphaera prunae strain Ron 12/II | 47304.5]
+JAWBBN010000028_1_4  -          icity0100            -              7e-31  102.6   0.0   1.8e-30  101.3   0.0   1.7   1   1   0   1   1   1   1 MAG: Thermosphaera sp. isolate GMQP_201705_bins_22 GMQP_201705_bins_22_scaffold_28, whole genome shotgun sequence.   [Thermosphaera sp. GMQP_201705_bins_22 | 2831947.9]
+CP050869_483_1       -          icity0100            -            1.8e-28   94.7   6.8   2.4e-28   94.3   6.8   1.2   1   0   0   1   1   1   1 CP050869_483.1 [Saccharolobus solfataricus strain POZ149 | 2287.27]
+JAWBBN010000024_7_4  -          icity0100            -            9.5e-24   79.1   2.7   1.3e-19   65.5   0.2   2.2   2   0   0   2   2   2   2 MAG: Thermosphaera sp. isolate GMQP_201705_bins_22 GMQP_201705_bins_22_scaffold_24, whole genome shotgun sequence.   [Thermosphaera sp. GMQP_201705_bins_22 | 2831947.9]
+#
+# Program:         hmmsearch
+# Version:         3.4 (Aug 2023)
+# Pipeline mode:   SEARCH
+# Query file:      ./data/hmm_profiles/Csx1_12_CAS-III.hmm
+# Target file:     ./results/5/archealcasaa.fasta
+# Option settings: hmmsearch --tblout ./results/5/archeal-hmmr/archeal-Csx1_12_CAS-III.tbl -E 1e-05 ./data/hmm_profiles/Csx1_12_CAS-III.hmm ./results/5/archealcasaa.fasta 
+# Current dir:     /home/tucamar/Documents/unileipzig/01-seq/praktikum
+# Date:            Thu Jan 29 20:02:18 2026
+# [ok]

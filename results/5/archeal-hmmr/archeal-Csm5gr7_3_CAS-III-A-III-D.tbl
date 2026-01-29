@@ -1,0 +1,23 @@
+#                                                               --- full sequence ---- --- best 1 domain ---- --- domain number estimation ----
+# target name        accession  query name           accession    E-value  score  bias   E-value  score  bias   exp reg clu  ov env dom rep inc description of target
+#------------------- ---------- -------------------- ---------- --------- ------ ----- --------- ------ -----   --- --- --- --- --- --- --- --- ---------------------
+JALWJO010000021_36_1 -          mkCas0182            -            1.5e-27   91.6   0.9   3.7e-27   90.3   0.9   1.7   1   1   0   1   1   1   1 MAG: DPANN group archaeon isolate M17_metabat1_scaf2bin.059 M17_NODE_691_length_35747_cov_2.916199, whole genome shotgun sequence.   [DPANN group archaeon M17_metabat1_scaf2bin.059 _ 2599936.45]
+BPTO01000082_3_4     -          mkCas0182            -            7.2e-19   63.0   9.0   1.3e-14   49.0   9.0   3.3   1   1   0   1   1   1   1 MAG: Candidatus Heimdallarchaeota archaeon 8H_bin2 DNA, 8H_mb2_bin2_NODE_179, whole genome shotgun sequence.   [Candidatus Heimdallarchaeota archaeon 8H_bin2 _ 2026747.124]
+JASGVY010000088_7_4  -          mkCas0182            -            5.6e-16   53.5   0.0   7.8e-12   39.9   0.0   2.5   2   1   0   2   2   2   2 MAG: Euryarchaeota archaeon isolate MAG97_MWBP c_000000060999, whole genome shotgun sequence.   [Euryarchaeota archaeon MAG97_MWBP | 2026739.881]
+JAWBBN010000028_3_4  -          mkCas0182            -            1.6e-12   42.1   1.8   6.7e-07   23.6   2.2   2.9   1   1   1   2   2   2   2 MAG: Thermosphaera sp. isolate GMQP_201705_bins_22 GMQP_201705_bins_22_scaffold_28, whole genome shotgun sequence.   [Thermosphaera sp. GMQP_201705_bins_22 | 2831947.9]
+MDVT01000006_135_4   -          mkCas0182            -              2e-06   22.1   1.3     3e-06   21.5   0.2   1.8   2   0   0   2   2   2   1 Archaeon Odin LCB_4 OdinLCB4_contig000006, whole genome shotgun sequence.   [archaeon Odin LCB_4 _ 1841599.4]
+CP050869_455_4       -          mkCas0182            -            5.3e-06   20.7   0.0   7.5e-06   20.1   0.0   1.2   1   0   0   1   1   1   1 CP050869_455.1 [Saccharolobus solfataricus strain POZ149 | 2287.27]
+CP050869_453_4       -          mkCas0182            -            5.5e-06   20.6   0.0     8e-06   20.1   0.0   1.1   1   0   0   1   1   1   1 CP050869_453.1 [Saccharolobus solfataricus strain POZ149 | 2287.27]
+AHJS01000002_7_4     -          mkCas0182            -            5.7e-06   20.6   0.0   8.3e-06   20.0   0.0   1.2   1   0   0   1   1   1   1 Sulfolobus islandicus M.16.46 contig002, whole genome shotgun sequence.   [Sulfolobus islandicus M.16.46 | 1132505.7]
+JALWRR010000043_7_4  -          mkCas0182            -              6e-06   20.5   0.0   2.2e-05   18.6   0.0   1.8   2   0   0   2   2   2   1 MAG: Asgard group archaeon isolate M2_metabat1_scaf2bin.245 M2_NODE_15687_length_7588_cov_2.210428, whole genome shotgun sequence.   [Asgard group archaeon M2_metabat1_scaf2bin.245 _ 2591838.16]
+AHJS01000002_9_4     -          mkCas0182            -            9.5e-06   19.8   0.0     1e-05   19.7   0.0   1.3   1   0   0   1   1   1   1 Sulfolobus islandicus M.16.46 contig002, whole genome shotgun sequence.   [Sulfolobus islandicus M.16.46 | 1132505.7]
+#
+# Program:         hmmsearch
+# Version:         3.4 (Aug 2023)
+# Pipeline mode:   SEARCH
+# Query file:      ./data/hmm_profiles/Csm5gr7_3_CAS-III-A-III-D.hmm
+# Target file:     ./results/5/archealcasaa.fasta
+# Option settings: hmmsearch --tblout ./results/5/archeal-hmmr/archeal-Csm5gr7_3_CAS-III-A-III-D.tbl -E 1e-05 ./data/hmm_profiles/Csm5gr7_3_CAS-III-A-III-D.hmm ./results/5/archealcasaa.fasta 
+# Current dir:     /home/tucamar/Documents/unileipzig/01-seq/praktikum
+# Date:            Thu Jan 29 20:02:16 2026
+# [ok]

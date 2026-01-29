@@ -1,0 +1,19 @@
+#                                                               --- full sequence ---- --- best 1 domain ---- --- domain number estimation ----
+# target name        accession  query name           accession    E-value  score  bias   E-value  score  bias   exp reg clu  ov env dom rep inc description of target
+#------------------- ---------- -------------------- ---------- --------- ------ ----- --------- ------ -----   --- --- --- --- --- --- --- --- ---------------------
+JAEWXF010000028_94_4 -          cd09651              -            7.5e-84  275.5   0.0   9.4e-84  275.2   0.0   1.1   1   0   0   1   1   1   1 MAG: Euryarchaeota archaeon isolate OH_SFB_127 k127_638371, whole genome shotgun sequence.   [Euryarchaeota archaeon OH_SFB_127 | 2026739.683]
+JAEWZK010000068_5_1  -          cd09651              -            3.9e-63  207.9   0.0   4.9e-63  207.6   0.0   1.1   1   0   0   1   1   1   1 MAG: Euryarchaeota archaeon isolate OH_SFB_208 k127_164743, whole genome shotgun sequence.   [Euryarchaeota archaeon OH_SFB_208 | 2026739.722]
+JAACQH010000066_3_1  -          cd09651              -            5.3e-07   24.7   0.0   1.5e-06   23.2   0.0   1.6   1   1   0   1   1   1   1 JAACQH010000066_3.1 [Candidatus Altiarchaeum hamiconexum strain CG_2015-04_33_537 _ 1803513.5]
+JAACVF010000037_3_1  -          cd09651              -            5.3e-07   24.7   0.0   1.5e-06   23.2   0.0   1.6   1   1   0   1   1   1   1 JAACVF010000037_3.1 [Candidatus Altiarchaeum hamiconexum strain CG_2015-01_33_1645 _ 1803513.3]
+JAGTWQ010000046_5_1  -          cd09651              -            2.3e-06   22.7   0.0   1.3e-05   20.2   0.0   2.2   1   1   0   1   1   1   1 JAGTWQ010000046_5.1 [Candidatus Altiarchaeum sp. strain GA_1_2 _ 2817952.4]
+BPTO01000082_9_4     -          cd09651              -            6.1e-06   21.2   0.0   1.8e-05   19.7   0.0   1.7   1   1   0   1   1   1   1 MAG: Candidatus Heimdallarchaeota archaeon 8H_bin2 DNA, 8H_mb2_bin2_NODE_179, whole genome shotgun sequence.   [Candidatus Heimdallarchaeota archaeon 8H_bin2 _ 2026747.124]
+#
+# Program:         hmmsearch
+# Version:         3.4 (Aug 2023)
+# Pipeline mode:   SEARCH
+# Query file:      ./data/hmm_profiles/Cas5_0_CAS-I-C.hmm
+# Target file:     ./results/5/archealcasaa.fasta
+# Option settings: hmmsearch --tblout ./results/5/archeal-hmmr/archeal-Cas5_0_CAS-I-C.tbl -E 1e-05 ./data/hmm_profiles/Cas5_0_CAS-I-C.hmm ./results/5/archealcasaa.fasta 
+# Current dir:     /home/tucamar/Documents/unileipzig/01-seq/praktikum
+# Date:            Thu Jan 29 20:02:00 2026
+# [ok]

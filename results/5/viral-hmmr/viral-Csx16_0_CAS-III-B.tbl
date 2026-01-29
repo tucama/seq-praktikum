@@ -1,0 +1,26 @@
+#                                                               --- full sequence ---- --- best 1 domain ---- --- domain number estimation ----
+# target name        accession  query name           accession    E-value  score  bias   E-value  score  bias   exp reg clu  ov env dom rep inc description of target
+#------------------- ---------- -------------------- ---------- --------- ------ ----- --------- ------ -----   --- --- --- --- --- --- --- --- ---------------------
+156967-171879_10     -          icity0062            -            1.5e-11   45.9   0.0   1.9e-11   45.5   0.0   1.2   1   0   0   1   1   1   1 [1 - 351] 
+189299-204151_10     -          icity0062            -            1.5e-11   45.9   0.0   1.9e-11   45.5   0.0   1.2   1   0   0   1   1   1   1 [1 - 351] 
+189420-204342_10     -          icity0062            -            1.5e-11   45.9   0.0   1.9e-11   45.5   0.0   1.2   1   0   0   1   1   1   1 [1 - 351] 
+216372-231196_436    -          icity0062            -            1.5e-11   45.9   0.0   1.9e-11   45.5   0.0   1.2   1   0   0   1   1   1   1 [14825 - 14475] (REVERSE SENSE) 
+217938-232849_438    -          icity0062            -            1.5e-11   45.9   0.0   1.9e-11   45.5   0.0   1.2   1   0   0   1   1   1   1 [14912 - 14562] (REVERSE SENSE) 
+241972-256913_10     -          icity0062            -            1.5e-11   45.9   0.0   1.9e-11   45.5   0.0   1.2   1   0   0   1   1   1   1 [1 - 351] 
+242222-258284_10     -          icity0062            -            1.5e-11   45.9   0.0   1.9e-11   45.5   0.0   1.2   1   0   0   1   1   1   1 [1 - 351] 
+343993-359209_447    -          icity0062            -            1.5e-11   45.9   0.0   1.9e-11   45.5   0.0   1.2   1   0   0   1   1   1   1 [15217 - 14867] (REVERSE SENSE) 
+6599-21514_438       -          icity0062            -            1.5e-11   45.9   0.0   1.9e-11   45.5   0.0   1.2   1   0   0   1   1   1   1 [14916 - 14566] (REVERSE SENSE) 
+71503-86720_446      -          icity0062            -            1.5e-11   45.9   0.0   1.9e-11   45.5   0.0   1.2   1   0   0   1   1   1   1 [15218 - 14868] (REVERSE SENSE) 
+1679215-1693780_419  -          icity0062            -            5.7e-10   40.8   0.0     7e-10   40.5   0.0   1.2   1   0   0   1   1   1   1 [13065 - 13520] 
+638276567_476        -          icity0062            -            4.4e-07   31.5   0.0   4.9e-07   31.3   0.0   1.2   1   0   0   1   1   1   1 [16356 - 16703] 
+638276566_576        -          icity0062            -            7.2e-07   30.8   0.0   7.9e-07   30.6   0.0   1.2   1   0   0   1   1   1   1 [19823 - 20170] 
+#
+# Program:         hmmsearch
+# Version:         3.4 (Aug 2023)
+# Pipeline mode:   SEARCH
+# Query file:      ./data/hmm_profiles/Csx16_0_CAS-III-B.hmm
+# Target file:     ./results/5/viralaminoacids.fa
+# Option settings: hmmsearch --tblout ./results/5/hmmr/viral-Csx16_0_CAS-III-B.tbl -E 1e-05 ./data/hmm_profiles/Csx16_0_CAS-III-B.hmm ./results/5/viralaminoacids.fa 
+# Current dir:     /home/tucamar/Documents/unileipzig/01-seq/praktikum
+# Date:            Thu Jan 29 14:59:22 2026
+# [ok]

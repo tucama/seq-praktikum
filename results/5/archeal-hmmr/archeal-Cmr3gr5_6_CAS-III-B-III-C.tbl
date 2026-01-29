@@ -1,0 +1,19 @@
+#                                                               --- full sequence ---- --- best 1 domain ---- --- domain number estimation ----
+# target name        accession  query name           accession    E-value  score  bias   E-value  score  bias   exp reg clu  ov env dom rep inc description of target
+#------------------- ---------- -------------------- ---------- --------- ------ ----- --------- ------ -----   --- --- --- --- --- --- --- --- ---------------------
+JAKPCO010000074_10_4 -          mkCas0067            -            3.4e-80  264.4   0.0   3.8e-80  264.3   0.0   1.0   1   0   0   1   1   1   1 MAG: Euryarchaeota archaeon isolate JPMR_maxbin.022_sub k141_501097, whole genome shotgun sequence.   [Euryarchaeota archaeon JPMR_maxbin.022_sub | 2026739.828]
+JASGVY010000108_10_1 -          mkCas0067            -            2.5e-73  241.9   0.0     3e-73  241.6   0.0   1.1   1   0   0   1   1   1   1 MAG: Euryarchaeota archaeon isolate MAG97_MWBP c_000000085827, whole genome shotgun sequence.   [Euryarchaeota archaeon MAG97_MWBP | 2026739.881]
+JABCTZ010000040_9_1  -          mkCas0067            -            7.2e-72  237.1   7.4     9e-72  236.8   7.4   1.1   1   0   0   1   1   1   1 JABCTZ010000040_9.1 [Candidatus Heimdallarchaeota archaeon strain HM7_B34 _ 2026747.25]
+WAKA01000195_6_1     -          mkCas0067            -            1.6e-58  193.3   2.9   2.5e-58  192.7   2.9   1.3   1   0   0   1   1   1   1 MAG: Candidatus Heimdallarchaeota archaeon isolate S012_26_esom k151_50353, whole genome shotgun sequence.   [Candidatus Heimdallarchaeota archaeon S012_26_esom _ 2026747.189]
+JAWAQK010000003_22_1 -          mkCas0067            -            6.8e-46  151.8   0.0   1.2e-45  151.1   0.0   1.4   1   1   0   1   1   1   1 MAG: Candidatus Thorarchaeota archaeon isolate SZTDM-2_201709_bins_98 SZTDM-2_201709_bins_98_scaffold_3, whole genome shotgun sequence.   [Candidatus Thorarchaeota archaeon SZTDM-2_201709_bins_98 _ 2053491.161]
+MDVT01000006_140_4   -          mkCas0067            -            1.2e-13   46.1   0.5   6.6e-11   37.1   0.2   2.2   2   0   0   2   2   2   2 Archaeon Odin LCB_4 OdinLCB4_contig000006, whole genome shotgun sequence.   [archaeon Odin LCB_4 _ 1841599.4]
+#
+# Program:         hmmsearch
+# Version:         3.4 (Aug 2023)
+# Pipeline mode:   SEARCH
+# Query file:      ./data/hmm_profiles/Cmr3gr5_6_CAS-III-B-III-C.hmm
+# Target file:     ./results/5/archealcasaa.fasta
+# Option settings: hmmsearch --tblout ./results/5/archeal-hmmr/archeal-Cmr3gr5_6_CAS-III-B-III-C.tbl -E 1e-05 ./data/hmm_profiles/Cmr3gr5_6_CAS-III-B-III-C.hmm ./results/5/archealcasaa.fasta 
+# Current dir:     /home/tucamar/Documents/unileipzig/01-seq/praktikum
+# Date:            Thu Jan 29 20:02:09 2026
+# [ok]

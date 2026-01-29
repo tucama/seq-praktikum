@@ -1,0 +1,16 @@
+#                                                                --- full sequence ---- --- best 1 domain ---- --- domain number estimation ----
+# target name         accession  query name           accession    E-value  score  bias   E-value  score  bias   exp reg clu  ov env dom rep inc description of target
+# ------------------- ---------- -------------------- ---------- --------- ------ ----- --------- ------ -----   --- --- --- --- --- --- --- --- ---------------------
+JAWAQK010000072_2_1   -          TIGR01908            TIGR01908    2.3e-30  101.0   0.0   3.2e-30  100.6   0.0   1.1   1   0   0   1   1   1   1 MAG: Candidatus Thorarchaeota archaeon isolate SZTDM-2_201709_bins_98 SZTDM-2_201709_bins_98_scaffold_72, whole genome shotgun sequence.   [Candidatus Thorarchaeota archaeon SZTDM-2_201709_bins_98 _ 2053491.161]
+JAGSHN010000023_114_4 -          TIGR01908            TIGR01908    8.3e-22   72.9   0.0   7.3e-21   69.8   0.0   1.9   1   1   0   1   1   1   1 MAG: Candidatus Thorarchaeota archaeon isolate A361 k151_821622, whole genome shotgun sequence.   [Candidatus Thorarchaeota archaeon A361 _ 2053491.129]
+JASGVY010000048_5_4   -          TIGR01908            TIGR01908    5.5e-08   27.5   0.0   0.00054   14.4   0.0   2.2   2   0   0   2   2   2   2 MAG: Euryarchaeota archaeon isolate MAG97_MWBP c_000000030913, whole genome shotgun sequence.   [Euryarchaeota archaeon MAG97_MWBP | 2026739.881]
+#
+# Program:         hmmsearch
+# Version:         3.4 (Aug 2023)
+# Pipeline mode:   SEARCH
+# Query file:      ./data/hmm_profiles/Cas8a1_0_IB.hmm
+# Target file:     ./results/5/archealcasaa.fasta
+# Option settings: hmmsearch --tblout ./results/5/archeal-hmmr/archeal-Cas8a1_0_IB.tbl -E 1e-05 ./data/hmm_profiles/Cas8a1_0_IB.hmm ./results/5/archealcasaa.fasta 
+# Current dir:     /home/tucamar/Documents/unileipzig/01-seq/praktikum
+# Date:            Thu Jan 29 20:02:04 2026
+# [ok]

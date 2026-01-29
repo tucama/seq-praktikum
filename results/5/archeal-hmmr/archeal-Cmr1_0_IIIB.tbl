@@ -1,0 +1,20 @@
+#                                                               --- full sequence ---- --- best 1 domain ---- --- domain number estimation ----
+# target name        accession  query name           accession    E-value  score  bias   E-value  score  bias   exp reg clu  ov env dom rep inc description of target
+#------------------- ---------- -------------------- ---------- --------- ------ ----- --------- ------ -----   --- --- --- --- --- --- --- --- ---------------------
+JAEWZK010000111_42_1 -          cmr1_IIIB_maka_4     -            7.8e-41  135.6   0.0   9.8e-41  135.3   0.0   1.1   1   0   0   1   1   1   1 MAG: Euryarchaeota archaeon isolate OH_SFB_208 k127_971368, whole genome shotgun sequence.   [Euryarchaeota archaeon OH_SFB_208 | 2026739.722]
+JAKPCO010000094_2_1  -          cmr1_IIIB_maka_4     -            2.6e-16   54.9   0.0     3e-16   54.7   0.0   1.1   1   0   0   1   1   1   1 MAG: Euryarchaeota archaeon isolate JPMR_maxbin.022_sub k141_382833, whole genome shotgun sequence.   [Euryarchaeota archaeon JPMR_maxbin.022_sub | 2026739.828]
+CP050869_1005_1      -          cmr1_IIIB_maka_4     -            2.1e-15   51.9   6.7   6.3e-10   33.9   0.2   2.3   2   1   0   2   2   2   2 CP050869_1005.1 [Saccharolobus solfataricus strain POZ149 | 2287.27]
+JAWBBN010000024_5_1  -          cmr1_IIIB_maka_4     -            5.3e-13   44.0   0.7   4.7e-12   40.8   0.4   2.3   2   1   0   2   2   2   1 MAG: Thermosphaera sp. isolate GMQP_201705_bins_22 GMQP_201705_bins_22_scaffold_24, whole genome shotgun sequence.   [Thermosphaera sp. GMQP_201705_bins_22 | 2831947.9]
+JALWRR010000054_1_4  -          cmr1_IIIB_maka_4     -              1e-11   39.7   4.0   3.1e-10   34.9   4.0   3.0   1   1   0   1   1   1   1 MAG: Asgard group archaeon isolate M2_metabat1_scaf2bin.245 M2_NODE_17319_length_7154_cov_2.482425, whole genome shotgun sequence.   [Asgard group archaeon M2_metabat1_scaf2bin.245 _ 2591838.16]
+JAKPCO010000094_3_1  -          cmr1_IIIB_maka_4     -            1.1e-09   33.0   0.2   7.5e-07   23.7   0.1   2.1   2   0   0   2   2   2   2 MAG: Euryarchaeota archaeon isolate JPMR_maxbin.022_sub k141_382833, whole genome shotgun sequence.   [Euryarchaeota archaeon JPMR_maxbin.022_sub | 2026739.828]
+AHJS01000002_138_1   -          cmr1_IIIB_maka_4     -            1.9e-08   29.0   0.0   1.9e-08   29.0   0.0   1.0   1   0   0   1   1   1   1 Sulfolobus islandicus M.16.46 contig002, whole genome shotgun sequence.   [Sulfolobus islandicus M.16.46 | 1132505.7]
+#
+# Program:         hmmsearch
+# Version:         3.4 (Aug 2023)
+# Pipeline mode:   SEARCH
+# Query file:      ./data/hmm_profiles/Cmr1_0_IIIB.hmm
+# Target file:     ./results/5/archealcasaa.fasta
+# Option settings: hmmsearch --tblout ./results/5/archeal-hmmr/archeal-Cmr1_0_IIIB.tbl -E 1e-05 ./data/hmm_profiles/Cmr1_0_IIIB.hmm ./results/5/archealcasaa.fasta 
+# Current dir:     /home/tucamar/Documents/unileipzig/01-seq/praktikum
+# Date:            Thu Jan 29 20:02:08 2026
+# [ok]

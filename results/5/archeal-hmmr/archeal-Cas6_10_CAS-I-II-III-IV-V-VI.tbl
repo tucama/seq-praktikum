@@ -1,0 +1,20 @@
+#                                                                --- full sequence ---- --- best 1 domain ---- --- domain number estimation ----
+# target name         accession  query name           accession    E-value  score  bias   E-value  score  bias   exp reg clu  ov env dom rep inc description of target
+# ------------------- ---------- -------------------- ---------- --------- ------ ----- --------- ------ -----   --- --- --- --- --- --- --- --- ---------------------
+JAKPCO010000074_5_1   -          mkCas0066            -            9.3e-71  233.6   0.0     1e-70  233.5   0.0   1.0   1   0   0   1   1   1   1 MAG: Euryarchaeota archaeon isolate JPMR_maxbin.022_sub k141_501097, whole genome shotgun sequence.   [Euryarchaeota archaeon JPMR_maxbin.022_sub | 2026739.828]
+JASGVY010000088_4_1   -          mkCas0066            -            7.1e-48  158.4   0.0   4.6e-47  155.8   0.0   2.1   1   1   0   1   1   1   1 MAG: Euryarchaeota archaeon isolate MAG97_MWBP c_000000060999, whole genome shotgun sequence.   [Euryarchaeota archaeon MAG97_MWBP | 2026739.881]
+JAEWZK010000111_41_1  -          mkCas0066            -            4.6e-23   76.9   0.0   2.3e-13   45.1   0.0   2.2   2   0   0   2   2   2   2 MAG: Euryarchaeota archaeon isolate OH_SFB_208 k127_971368, whole genome shotgun sequence.   [Euryarchaeota archaeon OH_SFB_208 | 2026739.722]
+WAKA01000076_7_4      -          mkCas0066            -              2e-11   38.7   0.1   4.1e-11   37.6   0.1   1.6   1   1   0   1   1   1   1 MAG: Candidatus Heimdallarchaeota archaeon isolate S012_26_esom k151_217722, whole genome shotgun sequence.   [Candidatus Heimdallarchaeota archaeon S012_26_esom _ 2026747.189]
+WAKA01000004_19_4     -          mkCas0066            -            3.4e-06   21.5   2.1    0.0012   13.1   0.6   2.9   2   1   0   2   2   2   2 MAG: Candidatus Heimdallarchaeota archaeon isolate S012_26_esom k151_108024, whole genome shotgun sequence.   [Candidatus Heimdallarchaeota archaeon S012_26_esom _ 2026747.189]
+JAWAQK010000041_15_4  -          mkCas0066            -            4.1e-06   21.2   0.0   7.2e-06   20.4   0.0   1.4   1   0   0   1   1   1   1 MAG: Candidatus Thorarchaeota archaeon isolate SZTDM-2_201709_bins_98 SZTDM-2_201709_bins_98_scaffold_41, whole genome shotgun sequence.   [Candidatus Thorarchaeota archaeon SZTDM-2_201709_bins_98 _ 2053491.161]
+JABCTZ010000036_337_1 -          mkCas0066            -            7.2e-06   20.4   0.0    0.0019   12.4   0.0   2.4   2   0   0   2   2   2   2 JABCTZ010000036_337.1 [Candidatus Heimdallarchaeota archaeon strain HM7_B34 _ 2026747.25]
+#
+# Program:         hmmsearch
+# Version:         3.4 (Aug 2023)
+# Pipeline mode:   SEARCH
+# Query file:      ./data/hmm_profiles/Cas6_10_CAS-I-II-III-IV-V-VI.hmm
+# Target file:     ./results/5/archealcasaa.fasta
+# Option settings: hmmsearch --tblout ./results/5/archeal-hmmr/archeal-Cas6_10_CAS-I-II-III-IV-V-VI.tbl -E 1e-05 ./data/hmm_profiles/Cas6_10_CAS-I-II-III-IV-V-VI.hmm ./results/5/archealcasaa.fasta 
+# Current dir:     /home/tucamar/Documents/unileipzig/01-seq/praktikum
+# Date:            Thu Jan 29 20:02:02 2026
+# [ok]

@@ -1,0 +1,17 @@
+#                                                               --- full sequence ---- --- best 1 domain ---- --- domain number estimation ----
+# target name        accession  query name           accession    E-value  score  bias   E-value  score  bias   exp reg clu  ov env dom rep inc description of target
+#------------------- ---------- -------------------- ---------- --------- ------ ----- --------- ------ -----   --- --- --- --- --- --- --- --- ---------------------
+JAWBBN010000015_9_4  -          cd09723              -              5e-27   89.6   0.0   8.4e-27   88.9   0.0   1.3   1   0   0   1   1   1   1 MAG: Thermosphaera sp. isolate GMQP_201705_bins_22 GMQP_201705_bins_22_scaffold_15, whole genome shotgun sequence.   [Thermosphaera sp. GMQP_201705_bins_22 | 2831947.9]
+AHJS01000001_970_4   -          cd09723              -            2.3e-08   29.3   0.1   5.9e-08   27.9   0.1   1.7   1   1   0   1   1   1   1 Sulfolobus islandicus M.16.46 contig001, whole genome shotgun sequence.   [Sulfolobus islandicus M.16.46 | 1132505.7]
+CP050869_476_4       -          cd09723              -            4.6e-08   28.3   0.1   1.1e-07   27.0   0.1   1.7   1   1   0   1   1   1   1 CP050869_476.1 [Saccharolobus solfataricus strain POZ149 | 2287.27]
+CP031156_157_4       -          cd09723              -            4.3e-06   21.9   0.0   2.3e-05   19.6   0.0   2.1   1   1   0   1   1   1   1 CP031156_157.1 [Metallosphaera prunae strain Ron 12/II | 47304.5]
+#
+# Program:         hmmsearch
+# Version:         3.4 (Aug 2023)
+# Pipeline mode:   SEARCH
+# Query file:      ./data/hmm_profiles/Csx1_5_CAS-III.hmm
+# Target file:     ./results/5/archealcasaa.fasta
+# Option settings: hmmsearch --tblout ./results/5/archeal-hmmr/archeal-Csx1_5_CAS-III.tbl -E 1e-05 ./data/hmm_profiles/Csx1_5_CAS-III.hmm ./results/5/archealcasaa.fasta 
+# Current dir:     /home/tucamar/Documents/unileipzig/01-seq/praktikum
+# Date:            Thu Jan 29 20:02:18 2026
+# [ok]

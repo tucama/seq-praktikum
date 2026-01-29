@@ -1,0 +1,17 @@
+#                                                               --- full sequence ---- --- best 1 domain ---- --- domain number estimation ----
+# target name        accession  query name           accession    E-value  score  bias   E-value  score  bias   exp reg clu  ov env dom rep inc description of target
+#------------------- ---------- -------------------- ---------- --------- ------ ----- --------- ------ -----   --- --- --- --- --- --- --- --- ---------------------
+JAEWZK010000002_6_4  -          TIGR03157            TIGR03157   1.3e-100  331.4   0.2  1.5e-100  331.1   0.2   1.0   1   0   0   1   1   1   1 MAG: Euryarchaeota archaeon isolate OH_SFB_208 k127_954494, whole genome shotgun sequence.   [Euryarchaeota archaeon OH_SFB_208 | 2026739.722]
+JAWAQK010000041_18_4 -          TIGR03157            TIGR03157    2.9e-37  123.5   0.2     4e-37  123.1   0.2   1.1   1   0   0   1   1   1   1 MAG: Candidatus Thorarchaeota archaeon isolate SZTDM-2_201709_bins_98 SZTDM-2_201709_bins_98_scaffold_41, whole genome shotgun sequence.   [Candidatus Thorarchaeota archaeon SZTDM-2_201709_bins_98 _ 2053491.161]
+JAHEXG010000039_12_1 -          TIGR03157            TIGR03157    8.9e-28   92.4   0.0   1.3e-27   91.9   0.0   1.3   1   0   0   1   1   1   1 MAG: Candidatus Altiarchaeales archaeon isolate nzgw1 NODE_3883_length_14957_cov_3.223308, whole genome shotgun sequence.   [Candidatus Altiarchaeales archaeon nzgw1 _ 2250256.25]
+WAKA01000076_9_4     -          TIGR03157            TIGR03157    6.7e-13   43.6   0.0   9.2e-13   43.1   0.0   1.1   1   0   0   1   1   1   1 MAG: Candidatus Heimdallarchaeota archaeon isolate S012_26_esom k151_217722, whole genome shotgun sequence.   [Candidatus Heimdallarchaeota archaeon S012_26_esom _ 2026747.189]
+#
+# Program:         hmmsearch
+# Version:         3.4 (Aug 2023)
+# Pipeline mode:   SEARCH
+# Query file:      ./data/hmm_profiles/Csc2_0_ID.hmm
+# Target file:     ./results/5/archealcasaa.fasta
+# Option settings: hmmsearch --tblout ./results/5/archeal-hmmr/archeal-Csc2_0_ID.tbl -E 1e-05 ./data/hmm_profiles/Csc2_0_ID.hmm ./results/5/archealcasaa.fasta 
+# Current dir:     /home/tucamar/Documents/unileipzig/01-seq/praktikum
+# Date:            Thu Jan 29 20:02:12 2026
+# [ok]

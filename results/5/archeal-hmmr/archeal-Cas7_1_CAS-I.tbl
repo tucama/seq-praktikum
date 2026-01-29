@@ -1,0 +1,30 @@
+#                                                               --- full sequence ---- --- best 1 domain ---- --- domain number estimation ----
+# target name        accession  query name           accession    E-value  score  bias   E-value  score  bias   exp reg clu  ov env dom rep inc description of target
+#------------------- ---------- -------------------- ---------- --------- ------ ----- --------- ------ -----   --- --- --- --- --- --- --- --- ---------------------
+CP050869_1014_1      -          cd09685              -           9.8e-106  348.0   0.0  1.1e-105  347.8   0.0   1.0   1   0   0   1   1   1   1 CP050869_1014.1 [Saccharolobus solfataricus strain POZ149 | 2287.27]
+AHJR01000001_903_1   -          cd09685              -           1.7e-104  343.9   0.0    2e-104  343.7   0.0   1.0   1   0   0   1   1   1   1 Sulfolobus islandicus M.16.43 chromosome, whole genome shotgun sequence.   [Sulfolobus islandicus M.16.43 | 1132504.5]
+AHJS01000002_35_1    -          cd09685              -           1.7e-104  343.9   0.0    2e-104  343.7   0.0   1.0   1   0   0   1   1   1   1 Sulfolobus islandicus M.16.46 contig002, whole genome shotgun sequence.   [Sulfolobus islandicus M.16.46 | 1132505.7]
+CP050869_439_1       -          cd09685              -             2e-102  337.2   0.0  2.3e-102  336.9   0.0   1.0   1   0   0   1   1   1   1 CP050869_439.1 [Saccharolobus solfataricus strain POZ149 | 2287.27]
+AHJS01000001_959_1   -          cd09685              -            1.6e-97  321.0   0.7     2e-97  320.8   0.7   1.0   1   0   0   1   1   1   1 Sulfolobus islandicus M.16.46 contig001, whole genome shotgun sequence.   [Sulfolobus islandicus M.16.46 | 1132505.7]
+CP050869_474_4       -          cd09685              -              2e-97  320.7   1.0   2.4e-97  320.5   1.0   1.0   1   0   0   1   1   1   1 CP050869_474.1 [Saccharolobus solfataricus strain POZ149 | 2287.27]
+JALWRR010000177_2_4  -          cd09685              -            1.9e-96  317.6   0.1   2.4e-96  317.2   0.1   1.1   1   0   0   1   1   1   1 MAG: Asgard group archaeon isolate M2_metabat1_scaf2bin.245 M2_NODE_67086_length_3161_cov_2.379367, whole genome shotgun sequence.   [Asgard group archaeon M2_metabat1_scaf2bin.245 _ 2591838.16]
+MDVT01000001_9_4     -          cd09685              -            3.5e-90  297.0   0.1   4.1e-90  296.8   0.1   1.0   1   0   0   1   1   1   1 Archaeon Odin LCB_4 OdinLCB4_contig000001, whole genome shotgun sequence.   [archaeon Odin LCB_4 _ 1841599.4]
+CP031156_168_1       -          cd09685              -            3.9e-89  293.6   0.1   4.7e-89  293.3   0.1   1.0   1   0   0   1   1   1   1 CP031156_168.1 [Metallosphaera prunae strain Ron 12/II | 47304.5]
+AHJR01000001_892_4   -          cd09685              -            4.2e-89  293.5   0.0   4.8e-89  293.3   0.0   1.0   1   0   0   1   1   1   1 Sulfolobus islandicus M.16.43 chromosome, whole genome shotgun sequence.   [Sulfolobus islandicus M.16.43 | 1132504.5]
+JAWBBN010000027_5_4  -          cd09685              -            9.3e-77  253.0   0.0   1.1e-76  252.7   0.0   1.0   1   0   0   1   1   1   1 MAG: Thermosphaera sp. isolate GMQP_201705_bins_22 GMQP_201705_bins_22_scaffold_27, whole genome shotgun sequence.   [Thermosphaera sp. GMQP_201705_bins_22 | 2831947.9]
+JAWBBN010000021_4_1  -          cd09685              -            2.6e-71  235.1   0.0   3.9e-71  234.5   0.0   1.3   1   0   0   1   1   1   1 MAG: Thermosphaera sp. isolate GMQP_201705_bins_22 GMQP_201705_bins_22_scaffold_21, whole genome shotgun sequence.   [Thermosphaera sp. GMQP_201705_bins_22 | 2831947.9]
+JAWBBN010000005_86_4 -          cd09685              -            3.9e-70  231.2   0.1   1.2e-69  229.7   0.1   1.7   1   1   0   1   1   1   1 MAG: Thermosphaera sp. isolate GMQP_201705_bins_22 GMQP_201705_bins_22_scaffold_5, whole genome shotgun sequence.   [Thermosphaera sp. GMQP_201705_bins_22 | 2831947.9]
+JAKPCO010000074_7_4  -          cd09685              -            3.6e-36  119.8   0.0   4.2e-36  119.6   0.0   1.0   1   0   0   1   1   1   1 MAG: Euryarchaeota archaeon isolate JPMR_maxbin.022_sub k141_501097, whole genome shotgun sequence.   [Euryarchaeota archaeon JPMR_maxbin.022_sub | 2026739.828]
+CP050869_1020_4      -          cd09685              -            3.5e-24   80.5   0.0   4.5e-24   80.2   0.0   1.0   1   0   0   1   1   1   1 CP050869_1020.1 [Saccharolobus solfataricus strain POZ149 | 2287.27]
+WANZ01000015_3_4     -          cd09685              -            1.3e-08   29.4   1.1   2.5e-07   25.2   1.1   2.3   1   1   0   1   1   1   1 MAG: Candidatus Diapherotrites archaeon isolate S141_145_esom k151_178079, whole genome shotgun sequence.   [Candidatus Diapherotrites archaeon S141_145_esom _ 2026736.121]
+JAEWZJ010000009_34_4 -          cd09685              -            1.5e-06   22.7   0.0   8.2e-06   20.3   0.0   2.0   2   0   0   2   2   2   1 MAG: Euryarchaeota archaeon isolate OH_SFB_207 k127_1057020, whole genome shotgun sequence.   [Euryarchaeota archaeon OH_SFB_207 | 2026739.682]
+#
+# Program:         hmmsearch
+# Version:         3.4 (Aug 2023)
+# Pipeline mode:   SEARCH
+# Query file:      ./data/hmm_profiles/Cas7_1_CAS-I.hmm
+# Target file:     ./results/5/archealcasaa.fasta
+# Option settings: hmmsearch --tblout ./results/5/archeal-hmmr/archeal-Cas7_1_CAS-I.tbl -E 1e-05 ./data/hmm_profiles/Cas7_1_CAS-I.hmm ./results/5/archealcasaa.fasta 
+# Current dir:     /home/tucamar/Documents/unileipzig/01-seq/praktikum
+# Date:            Thu Jan 29 20:02:04 2026
+# [ok]

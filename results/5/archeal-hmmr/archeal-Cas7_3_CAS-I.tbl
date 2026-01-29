@@ -1,0 +1,37 @@
+#                                                                --- full sequence ---- --- best 1 domain ---- --- domain number estimation ----
+# target name         accession  query name           accession    E-value  score  bias   E-value  score  bias   exp reg clu  ov env dom rep inc description of target
+# ------------------- ---------- -------------------- ---------- --------- ------ ----- --------- ------ -----   --- --- --- --- --- --- --- --- ---------------------
+CP050869_439_1        -          pfam01905            -            2.5e-78  257.7   0.0     3e-78  257.5   0.0   1.0   1   0   0   1   1   1   1 CP050869_439.1 [Saccharolobus solfataricus strain POZ149 | 2287.27]
+JALWRR010000177_2_4   -          pfam01905            -              5e-78  256.7   0.0   6.4e-78  256.4   0.0   1.1   1   0   0   1   1   1   1 MAG: Asgard group archaeon isolate M2_metabat1_scaf2bin.245 M2_NODE_67086_length_3161_cov_2.379367, whole genome shotgun sequence.   [Asgard group archaeon M2_metabat1_scaf2bin.245 _ 2591838.16]
+CP050869_474_4        -          pfam01905            -            5.8e-77  253.3   1.0   6.8e-77  253.0   1.0   1.0   1   0   0   1   1   1   1 CP050869_474.1 [Saccharolobus solfataricus strain POZ149 | 2287.27]
+CP050869_1014_1       -          pfam01905            -            7.1e-77  253.0   0.0   8.3e-77  252.7   0.0   1.0   1   0   0   1   1   1   1 CP050869_1014.1 [Saccharolobus solfataricus strain POZ149 | 2287.27]
+CP031156_168_1        -          pfam01905            -            1.7e-76  251.8   0.0   2.1e-76  251.4   0.0   1.1   1   0   0   1   1   1   1 CP031156_168.1 [Metallosphaera prunae strain Ron 12/II | 47304.5]
+MDVT01000001_9_4      -          pfam01905            -            2.2e-76  251.4   0.1   2.7e-76  251.1   0.1   1.1   1   0   0   1   1   1   1 Archaeon Odin LCB_4 OdinLCB4_contig000001, whole genome shotgun sequence.   [archaeon Odin LCB_4 _ 1841599.4]
+AHJR01000001_903_1    -          pfam01905            -            3.3e-76  250.8   0.0   3.9e-76  250.5   0.0   1.0   1   0   0   1   1   1   1 Sulfolobus islandicus M.16.43 chromosome, whole genome shotgun sequence.   [Sulfolobus islandicus M.16.43 | 1132504.5]
+AHJS01000002_35_1     -          pfam01905            -            3.3e-76  250.8   0.0   3.9e-76  250.5   0.0   1.0   1   0   0   1   1   1   1 Sulfolobus islandicus M.16.46 contig002, whole genome shotgun sequence.   [Sulfolobus islandicus M.16.46 | 1132505.7]
+AHJS01000001_959_1    -          pfam01905            -            2.8e-75  247.8   0.6   3.3e-75  247.5   0.6   1.0   1   0   0   1   1   1   1 Sulfolobus islandicus M.16.46 contig001, whole genome shotgun sequence.   [Sulfolobus islandicus M.16.46 | 1132505.7]
+JAWBBN010000021_4_1   -          pfam01905            -            2.9e-66  218.2   0.0   3.5e-66  217.9   0.0   1.1   1   0   0   1   1   1   1 MAG: Thermosphaera sp. isolate GMQP_201705_bins_22 GMQP_201705_bins_22_scaffold_21, whole genome shotgun sequence.   [Thermosphaera sp. GMQP_201705_bins_22 | 2831947.9]
+JAWBBN010000005_86_4  -          pfam01905            -            1.9e-64  212.2   0.0   2.4e-64  211.9   0.0   1.1   1   0   0   1   1   1   1 MAG: Thermosphaera sp. isolate GMQP_201705_bins_22 GMQP_201705_bins_22_scaffold_5, whole genome shotgun sequence.   [Thermosphaera sp. GMQP_201705_bins_22 | 2831947.9]
+JAKPCO010000074_7_4   -          pfam01905            -            7.9e-64  210.2   0.0   9.4e-64  210.0   0.0   1.0   1   0   0   1   1   1   1 MAG: Euryarchaeota archaeon isolate JPMR_maxbin.022_sub k141_501097, whole genome shotgun sequence.   [Euryarchaeota archaeon JPMR_maxbin.022_sub | 2026739.828]
+JAWBBN010000027_5_4   -          pfam01905            -            8.8e-64  210.0   0.0   1.1e-63  209.7   0.0   1.1   1   0   0   1   1   1   1 MAG: Thermosphaera sp. isolate GMQP_201705_bins_22 GMQP_201705_bins_22_scaffold_27, whole genome shotgun sequence.   [Thermosphaera sp. GMQP_201705_bins_22 | 2831947.9]
+AHJR01000001_892_4    -          pfam01905            -            4.2e-56  184.9   0.2   4.8e-56  184.7   0.2   1.0   1   0   0   1   1   1   1 Sulfolobus islandicus M.16.43 chromosome, whole genome shotgun sequence.   [Sulfolobus islandicus M.16.43 | 1132504.5]
+WANZ01000015_3_4      -          pfam01905            -            5.3e-50  164.9   0.2   6.8e-50  164.5   0.2   1.1   1   0   0   1   1   1   1 MAG: Candidatus Diapherotrites archaeon isolate S141_145_esom k151_178079, whole genome shotgun sequence.   [Candidatus Diapherotrites archaeon S141_145_esom _ 2026736.121]
+JAEWZJ010000009_34_4  -          pfam01905            -            2.4e-23   77.5   0.0     8e-23   75.8   0.0   1.7   1   1   0   1   1   1   1 MAG: Euryarchaeota archaeon isolate OH_SFB_207 k127_1057020, whole genome shotgun sequence.   [Euryarchaeota archaeon OH_SFB_207 | 2026739.682]
+JAACQH010000085_3_4   -          pfam01905            -            9.3e-18   59.2   0.2   1.3e-17   58.6   0.2   1.2   1   0   0   1   1   1   1 JAACQH010000085_3.1 [Candidatus Altiarchaeum hamiconexum strain CG_2015-04_33_537 _ 1803513.5]
+JAACVF010000053_3_4   -          pfam01905            -            9.3e-18   59.2   0.2   1.3e-17   58.6   0.2   1.2   1   0   0   1   1   1   1 JAACVF010000053_3.1 [Candidatus Altiarchaeum hamiconexum strain CG_2015-01_33_1645 _ 1803513.3]
+AE017199_20_1         -          pfam01905            -            7.4e-17   56.2   0.1   4.9e-15   50.2   0.1   2.2   1   1   0   1   1   1   1 Nanoarchaeum equitans Kin4-M, complete genome.   [Nanoarchaeum equitans Kin4-M _ 228908.8]
+CP050869_1020_4       -          pfam01905            -            1.2e-13   45.7   0.0   1.5e-13   45.4   0.0   1.0   1   0   0   1   1   1   1 CP050869_1020.1 [Saccharolobus solfataricus strain POZ149 | 2287.27]
+JASGVY010000048_4_4   -          pfam01905            -            2.2e-12   41.5   0.0   3.8e-10   34.2   0.0   2.9   1   1   0   1   1   1   1 MAG: Euryarchaeota archaeon isolate MAG97_MWBP c_000000030913, whole genome shotgun sequence.   [Euryarchaeota archaeon MAG97_MWBP | 2026739.881]
+JAGSHN010000023_113_4 -          pfam01905            -            7.1e-12   39.9   0.0   9.6e-11   36.2   0.0   2.1   1   1   0   1   1   1   1 MAG: Candidatus Thorarchaeota archaeon isolate A361 k151_821622, whole genome shotgun sequence.   [Candidatus Thorarchaeota archaeon A361 _ 2053491.129]
+JAWAQK010000072_3_1   -          pfam01905            -            1.9e-11   38.4   0.0   3.6e-10   34.3   0.0   2.2   1   1   0   1   1   1   1 MAG: Candidatus Thorarchaeota archaeon isolate SZTDM-2_201709_bins_98 SZTDM-2_201709_bins_98_scaffold_72, whole genome shotgun sequence.   [Candidatus Thorarchaeota archaeon SZTDM-2_201709_bins_98 _ 2053491.161]
+WAKA01000012_2_4      -          pfam01905            -            3.3e-06   21.3   0.0   6.9e-06   20.2   0.0   1.5   1   1   0   1   1   1   1 MAG: Candidatus Heimdallarchaeota archaeon isolate S012_26_esom k151_11990, whole genome shotgun sequence.   [Candidatus Heimdallarchaeota archaeon S012_26_esom _ 2026747.189]
+#
+# Program:         hmmsearch
+# Version:         3.4 (Aug 2023)
+# Pipeline mode:   SEARCH
+# Query file:      ./data/hmm_profiles/Cas7_3_CAS-I.hmm
+# Target file:     ./results/5/archealcasaa.fasta
+# Option settings: hmmsearch --tblout ./results/5/archeal-hmmr/archeal-Cas7_3_CAS-I.tbl -E 1e-05 ./data/hmm_profiles/Cas7_3_CAS-I.hmm ./results/5/archealcasaa.fasta 
+# Current dir:     /home/tucamar/Documents/unileipzig/01-seq/praktikum
+# Date:            Thu Jan 29 20:02:04 2026
+# [ok]

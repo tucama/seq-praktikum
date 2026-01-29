@@ -1,0 +1,18 @@
+#                                                               --- full sequence ---- --- best 1 domain ---- --- domain number estimation ----
+# target name        accession  query name           accession    E-value  score  bias   E-value  score  bias   exp reg clu  ov env dom rep inc description of target
+#------------------- ---------- -------------------- ---------- --------- ------ ----- --------- ------ -----   --- --- --- --- --- --- --- --- ---------------------
+WAKA01000071_4_1     -          pfam09701            -            9.6e-34  111.3   1.1   1.1e-33  111.1   1.1   1.0   1   0   0   1   1   1   1 MAG: Candidatus Heimdallarchaeota archaeon isolate S012_26_esom k151_210843, whole genome shotgun sequence.   [Candidatus Heimdallarchaeota archaeon S012_26_esom _ 2026747.189]
+JAKPCO010000094_7_1  -          pfam09701            -            1.8e-33  110.4   0.8   2.1e-33  110.2   0.8   1.0   1   0   0   1   1   1   1 MAG: Euryarchaeota archaeon isolate JPMR_maxbin.022_sub k141_382833, whole genome shotgun sequence.   [Euryarchaeota archaeon JPMR_maxbin.022_sub | 2026739.828]
+JAEWZK010000111_46_1 -          pfam09701            -            1.4e-21   72.1   0.2   1.7e-21   71.8   0.2   1.1   1   0   0   1   1   1   1 MAG: Euryarchaeota archaeon isolate OH_SFB_208 k127_971368, whole genome shotgun sequence.   [Euryarchaeota archaeon OH_SFB_208 | 2026739.722]
+JAWBBN010000024_4_1  -          pfam09701            -            9.4e-09   30.7   0.1   2.7e-08   29.2   0.1   1.7   1   1   0   1   1   1   1 MAG: Thermosphaera sp. isolate GMQP_201705_bins_22 GMQP_201705_bins_22_scaffold_24, whole genome shotgun sequence.   [Thermosphaera sp. GMQP_201705_bins_22 | 2831947.9]
+CP050869_1004_1      -          pfam09701            -            6.1e-06   21.6   0.2   1.5e-05   20.3   0.2   1.7   1   1   0   1   1   1   1 CP050869_1004.1 [Saccharolobus solfataricus strain POZ149 | 2287.27]
+#
+# Program:         hmmsearch
+# Version:         3.4 (Aug 2023)
+# Pipeline mode:   SEARCH
+# Query file:      ./data/hmm_profiles/Cmr5gr11_14_CAS-III-B.hmm
+# Target file:     ./results/5/archealcasaa.fasta
+# Option settings: hmmsearch --tblout ./results/5/archeal-hmmr/archeal-Cmr5gr11_14_CAS-III-B.tbl -E 1e-05 ./data/hmm_profiles/Cmr5gr11_14_CAS-III-B.hmm ./results/5/archealcasaa.fasta 
+# Current dir:     /home/tucamar/Documents/unileipzig/01-seq/praktikum
+# Date:            Thu Jan 29 20:02:10 2026
+# [ok]

@@ -1,0 +1,20 @@
+#                                                                --- full sequence ---- --- best 1 domain ---- --- domain number estimation ----
+# target name         accession  query name           accession    E-value  score  bias   E-value  score  bias   exp reg clu  ov env dom rep inc description of target
+# ------------------- ---------- -------------------- ---------- --------- ------ ----- --------- ------ -----   --- --- --- --- --- --- --- --- ---------------------
+JASGVY010000088_3_4   -          icity0105            -              1e-24   82.4   0.0   1.3e-24   82.1   0.0   1.1   1   0   0   1   1   1   1 MAG: Euryarchaeota archaeon isolate MAG97_MWBP c_000000060999, whole genome shotgun sequence.   [Euryarchaeota archaeon MAG97_MWBP | 2026739.881]
+JALWJO010000021_28_4  -          icity0105            -            1.1e-11   39.7   0.0   2.4e-11   38.6   0.0   1.5   1   0   0   1   1   1   1 MAG: DPANN group archaeon isolate M17_metabat1_scaf2bin.059 M17_NODE_691_length_35747_cov_2.916199, whole genome shotgun sequence.   [DPANN group archaeon M17_metabat1_scaf2bin.059 _ 2599936.45]
+JAKPCO010000094_9_1   -          icity0105            -            1.8e-10   35.8   0.0   3.2e-10   35.0   0.0   1.3   1   0   0   1   1   1   1 MAG: Euryarchaeota archaeon isolate JPMR_maxbin.022_sub k141_382833, whole genome shotgun sequence.   [Euryarchaeota archaeon JPMR_maxbin.022_sub | 2026739.828]
+BPTO01000082_1_4      -          icity0105            -            5.4e-10   34.2   0.1   9.1e-10   33.5   0.1   1.3   1   0   0   1   1   1   1 MAG: Candidatus Heimdallarchaeota archaeon 8H_bin2 DNA, 8H_mb2_bin2_NODE_179, whole genome shotgun sequence.   [Candidatus Heimdallarchaeota archaeon 8H_bin2 _ 2026747.124]
+JALWJO010000021_26_1  -          icity0105            -            9.9e-08   26.8   0.0   1.5e-07   26.2   0.0   1.3   1   0   0   1   1   1   1 MAG: DPANN group archaeon isolate M17_metabat1_scaf2bin.059 M17_NODE_691_length_35747_cov_2.916199, whole genome shotgun sequence.   [DPANN group archaeon M17_metabat1_scaf2bin.059 _ 2599936.45]
+JAGSHN010000023_100_1 -          icity0105            -            2.2e-07   25.7   0.0   1.7e-06   22.7   0.0   2.2   2   1   1   3   3   3   1 MAG: Candidatus Thorarchaeota archaeon isolate A361 k151_821622, whole genome shotgun sequence.   [Candidatus Thorarchaeota archaeon A361 _ 2053491.129]
+CP031156_157_4        -          icity0105            -            3.7e-06   21.6   0.0   4.9e-06   21.3   0.0   1.3   1   0   0   1   1   1   1 CP031156_157.1 [Metallosphaera prunae strain Ron 12/II | 47304.5]
+#
+# Program:         hmmsearch
+# Version:         3.4 (Aug 2023)
+# Pipeline mode:   SEARCH
+# Query file:      ./data/hmm_profiles/CasR_0_CAS-III-B-III-D.hmm
+# Target file:     ./results/5/archealcasaa.fasta
+# Option settings: hmmsearch --tblout ./results/5/archeal-hmmr/archeal-CasR_0_CAS-III-B-III-D.tbl -E 1e-05 ./data/hmm_profiles/CasR_0_CAS-III-B-III-D.hmm ./results/5/archealcasaa.fasta 
+# Current dir:     /home/tucamar/Documents/unileipzig/01-seq/praktikum
+# Date:            Thu Jan 29 20:02:08 2026
+# [ok]
