@@ -8,11 +8,14 @@ task one was made using jupyter notebook and python pandas and seaborne for some
 
 ***PRINT plots here TODO***
 
-Stats files on the datasets quality were divided per dataset and were merged using the bash script `./scripts/merge_stats.sh`
+Stats files on the datasets quality were divided per dataset and were merged using the bash script 
+`./scripts/merge_stats.sh`
 
-Information on CRISPR-Cas regions on Archea genome were extracted using the programm CCTyper, it was run in batch using the bash script `./scripts/batch_cctyper.sh`
+Information on CRISPR-Cas regions on Archea genome were extracted using the programm CCTyper, it was run in batch using the bash script 
+`./scripts/batch_cctyper.sh`
 
-CCTyper outputed files for all genomes were merged using the bash script `./scripts/merge_cctyper_results.sh`
+CCTyper outputed files for all genomes were merged using the bash script 
+`./scripts/merge_cctyper_results.sh`
 
 The same notebook was also used for some EDA on outputed data from CCTyper
 
@@ -75,59 +78,37 @@ $rm viralgenomes_ids.tmp.txt
 
 ```bash
 #getorf
-$getorf -sequence ./results/5/blast/viralgenomes_match.fna -outseq ./results/5/blast/viralaminoacids_match.fa -find 1
+$getorf -sequence ./results/5/blast/viralgenomes_match.fna -outseq ./results/5/viralaminoacids.fa -find 1
 ```
 
 2 - Survey Viral proteins against acheal Cas proteins using hmm profiles
 ```bash
 # Download profiles from server
 $cp /path/in/server/HMM_profiles ./praktikum/data/hmm_profiles/
-
-# Run hmmsearch
-# rusts fd-find alternative to find
-$fd . ./data/hmm_profiles/profiles -t f -x hmmsearch -E 1e-05 {} ./results/5/blast/viralaminoacids_match.fa > ./results/5/hmm_cas_hits.tbl
 ```
 
-All hmm_profiles were surveid against `viralaminoacids_match.fa` and all stored in one single file `./results/5/hmm_cas_hits.tbl`, the no hits outputs were removed from the file using a nvim macro
-```bash
-$nvim ./results/5/hmm_cas_hits.tbl
-```
-```nvim
-# start recording macro and store macro on d
-qd
+Run hmmr on viral aminoacids
+`./scripts/hmmr_viralaa.sh`
 
-# search string "no hits"
-/no hits
+3 - Extract viral cas proteins and archeal cas proteins
 
-# search backwards string "hmmsearch"
-?hmmsearch ::
+Viral cas with script `./scripts/gather_viralcas.sh`
 
-# start selection mode
-shift+V
+Now extract the archeal genome regions that code cas proteins
 
-# search string "[ok]"
-/[ok]
+For that we need the archeal genomes and the genome range responsible for coding the cas proteins, we can find this in `./results/5/cctyper/cas_operons_merged.tsv`
 
-# delete selection
-d
+I made a script for it `./scripts/gather_archealcas_operons.sh`
 
-#finish macro
-q
+It gathers the genomic sequences responsible for the operons and also translates them to protein in all orfs, it needs to be cleaned
+`./scripts/clean_archeal_aa.sh` removes aa entries with stop codons "*"
 
-# run macro 1000 times
-1000@d
-```
+Not all of them have good evalues, so ill hmmr them with a treshhold of 1e-05, the same used for virus
 
-3 - Extract the region of viral genome that codes these proteins
+`./scripts/hmmr_archealaa.sh`
 
-Extract from `./results/5/hmm_cas_hits.tbl` the id and range
-```bash
-# rusts ripgrep alternative to grep
-# rusts sd-sed alternative to sed
-# multiple matches that are exactli the same
-$rg ">>" hmm_cas_hits.tbl | sd ">> " "" | tr -d "[" | tr -d "]" | sd " - " ":" | tr -d "(" | sd " SENSE\)" "" | sd " +" "\t" | sd "_\d+\t" "\t" | sort -u > viralcas_id_rg.tsv
-```
+Gather all matches from on cas protein from differente archeas into one file
+`./scripts/gather_archealcas_hmmr.sh`
 
-Now extract the viral renome regions, for that ill have to use a biopython script `./scripts/extract_viral_casgenes.py`
-
-
+Now we have to merge the viral cas proteins with the archeal 
+`merge_archvir_cas.sh`
