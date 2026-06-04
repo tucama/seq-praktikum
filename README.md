@@ -1,6 +1,43 @@
 # Directory for student Arthur Araújo de Laceda
 # Sequenzanalyse Praktikum
 
+## Project Overview
+
+The objective of this project is to investigate CRISPR-Cas systems in archaeal genomes and their interactions with viral genomes through a comparative bioinformatics workflow. The analysis combines genome mining, CRISPR array characterization, sequence similarity searches, and protein homology detection to identify viral targets of archaeal CRISPR systems and explore the presence of Cas-related proteins encoded by viruses.
+
+The project is divided into three main tasks:
+
+### 1. Characterization of Archaeal CRISPR-Cas Systems
+
+- Download and process archaeal genomes.
+- Assess genome quality and perform exploratory data analysis (EDA).
+- Identify and characterize CRISPR arrays and Cas operons using CRISPRCasTyper.
+- Generate summary statistics and merged datasets for downstream analyses.
+
+### 2. Identification of Viral Targets
+
+- Collect curated spacer sequences from archaeal CRISPR arrays.
+- Search spacer sequences against a viral genome database using BLAST.
+- Identify viral genomes that contain protospacers matching archaeal spacers, providing evidence of potential host-virus interactions.
+
+### 3. Detection of Viral Cas-Related Proteins
+
+- Translate viral genomes into putative protein sequences.
+- Search viral proteins against Cas protein HMM profiles used by CRISPRCasTyper.
+- Extract and compare Cas-related proteins from both archaeal and viral genomes.
+- Investigate the presence of complete, incomplete, or fragmented Cas proteins encoded by viruses, which may represent potential orphan genes or evidence of horizontal gene transfer.
+
+## Expected Outcomes
+
+The final output of this workflow consists of:
+
+- A catalog of CRISPR-Cas systems identified in archaeal genomes.
+- A set of viral genomes predicted to be targeted by archaeal CRISPR spacers.
+- A collection of Cas-related proteins detected in viral genomes.
+- Comparative datasets of archaeal and viral Cas proteins for downstream evolutionary analyses.
+
+Together, these results provide insights into host-virus interactions in archaeal systems, the evolutionary dynamics of CRISPR-Cas defense mechanisms, and the potential exchange of Cas-related genes between archaeal and viral genomes.
+
 # Task 1
 Genomes were downloaded from UNILEIPZIGs servers
 
@@ -111,4 +148,6 @@ Gather all matches from on cas protein from differente archeas into one file
 `./scripts/gather_archealcas_hmmr.sh`
 
 Now we have to merge the viral cas proteins with the archeal 
-`merge_archvir_cas.sh`
+`./scripts/merge_archvir_cas.sh`
+
+The resulting 6 Cas proteins were aligned using aliview
